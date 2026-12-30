@@ -342,6 +342,7 @@ This page is the index of every note. Notes about one device live with its frame
 |---|---|
 | [hardware.md](../../frames/lululemon-mirror-1.1/research/hardware.md) | Verified `A53_UART` (1.8 V) stock U-Boot entry, full eMMC/`boot0`/`boot1` backups, locked WebUSB fastboot RAM staging, and live RAM-only Magisk v31.1 (`arm64-v8a`, `u:r:magisk:s0`) + stock `vendor.keymaster-3-0-software` + authorized WebUSB ADB boot (`sys.boot_completed=1`, SELinux Enforcing, `/dev/block/ram0` `/data` leaving `mmcblk2p9` untouched) plus full live hardware recon (verified, 2026-12-12) |
 | [stock-android.md](../../frames/lululemon-mirror-1.1/research/stock-android.md) | Offline `super.img` recon: slot parity (`product_b` missing `AVBf` footer), `co.mirror.elevator` + `com.mirror.services` (`KioskController`) kiosk enforcer, unmodified AOSP `adbd`/`AdbDebuggingManager`, and `/product/media/bootanimation.zip` + `framework-res` RRO branding targets (read, 2026-12-12) |
+| [clarity-first-run.md](../../frames/lululemon-mirror-1.1/research/clarity-first-run.md) | The first Clarity run on the Mirror 1.1 (web D, Vitro C, 3 of 3 each): the runner options it needs, Vitro never finishing the heavy reference dashboard, a force-stop ignored once on Android 10, and Network ADB approvals that don't persist (#2336) |
 
 ### Amazon Fire Tablet ([`frames/amazon-fire-tablet/`](../../frames/amazon-fire-tablet/README.md#research-notes))
 

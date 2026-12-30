@@ -1,0 +1,9270 @@
+{
+ "schema": "glassworks.perf/4",
+ "protocol_version": 1,
+ "clarity": 1,
+ "measured_on": "2026-12-30",
+ "runs_attempted": 3,
+ "frame": {
+  "id": "lululemon-mirror-1.1",
+  "name": "lululemon Studio Mirror 1.1",
+  "device": {
+   "touch": false,
+   "engine": "vitro",
+   "model": "mirror_v1_1",
+   "manufacturer": "freescale",
+   "android": "10",
+   "api": 29,
+   "abi": "arm64-v8a",
+   "abilist": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "armeabi"
+   ],
+   "soc": "imx",
+   "cpu": {
+    "cores": 4,
+    "parts": [
+     "0xd03"
+    ],
+    "max_mhz": [
+     1800
+    ]
+   },
+   "mem_total_kb": 1991032,
+   "display": {
+    "px": [
+     1080,
+     1920
+    ],
+    "density": "240",
+    "vsync_ms": 16.667
+   },
+   "compile": {
+    "dexopt": [
+     {
+      "isa": "arm64",
+      "status": "speed-profile",
+      "reason": "unknown"
+     }
+    ],
+    "before": [
+     {
+      "isa": "arm64",
+      "status": "speed-profile",
+      "reason": "unknown"
+     }
+    ],
+    "clarity_compiled": true,
+    "profile_installer_result": 1,
+    "compile_said": "Success",
+    "compile_s": 52.4,
+    "odex_bytes": 44516432,
+    "odex_bytes_before": 44516432,
+    "primary_cpu_abi": "arm64-v8a",
+    "compiled": true,
+    "warning": null
+   },
+   "thermal_c": {},
+   "loadavg": [
+    "0.91",
+    "0.64",
+    "1.58"
+   ]
+  },
+  "app": {
+   "package": "dev.glassworks.generic_android",
+   "version_name": "1.3.0-beta.1",
+   "version_code": "10251",
+   "apk_bytes": 116043639,
+   "geckoview": null
+  }
+ },
+ "apk": [],
+ "ram": {
+  "reference_idle": {
+   "samples": 3,
+   "app_pss_kb": {
+    "median": 278594.0,
+    "min": 266819.0,
+    "max": 281052.0,
+    "n": 3
+   },
+   "by_role_pss_kb": {
+    "main": {
+     "median": 278594.0,
+     "min": 266819.0,
+     "max": 281052.0,
+     "n": 3
+    }
+   },
+   "main_kb": {
+    "code_kb": {
+     "median": 107256.0,
+     "min": 106668.0,
+     "max": 107636.0,
+     "n": 3
+    },
+    "graphics_kb": {
+     "median": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    },
+    "java_heap_kb": {
+     "median": 52804.0,
+     "min": 42472.0,
+     "max": 53468.0,
+     "n": 3
+    },
+    "native_heap_kb": {
+     "median": 82664.0,
+     "min": 80424.0,
+     "max": 83168.0,
+     "n": 3
+    },
+    "private_other_kb": {
+     "median": 6664.0,
+     "min": 6640.0,
+     "max": 7136.0,
+     "n": 3
+    },
+    "stack_kb": {
+     "median": 36.0,
+     "min": 36.0,
+     "max": 36.0,
+     "n": 3
+    },
+    "system_kb": {
+     "median": 30132.0,
+     "min": 28947.0,
+     "max": 30350.0,
+     "n": 3
+    },
+    "total_pss_kb": {
+     "median": 278727.0,
+     "min": 267086.0,
+     "max": 280724.0,
+     "n": 3
+    }
+   },
+   "device_used_pct": {
+    "median": 38.48,
+    "min": 38.33,
+    "max": 39.15,
+    "n": 3
+   },
+   "cpu_app_pct_of_core": {
+    "median": 50.54,
+    "min": 50.19,
+    "max": 52.07,
+    "n": 3
+   }
+  },
+  "graded_peak": {
+   "samples": 9,
+   "app_pss_kb": 243903,
+   "by_role_pss_kb": {
+    "main": 243903
+   },
+   "app_rss_hwm_kb": 301608,
+   "mem_available_min_kb": 1238284
+  },
+  "panes": [],
+  "screen_off_samples": [],
+  "panes_waiting": [],
+  "panes_not_switched": [],
+  "budget": {
+   "budget": {
+    "app_pss_max_pct_of_ram": 50,
+    "device_available_min_pct": 15
+   },
+   "checks": {
+    "app_pss_peak": {
+     "value_kb": 243903,
+     "budget_kb": 995516,
+     "ok": true
+    },
+    "device_available_min": {
+     "value_kb": 1211536,
+     "budget_kb": 298655,
+     "ok": true
+    }
+   },
+   "ok": true
+  },
+  "pane_budget": {}
+ },
+ "fake_ha": {
+  "commands": 999,
+  "unknown": {},
+  "failed": {},
+  "stream_sent": 2188,
+  "stream_late_max_ms": 0.6,
+  "stream_late_detail_max_ms": 0.7,
+  "stream_dropped": 0,
+  "stream_unsettled": 0,
+  "reset_unsent": 0,
+  "gave_up": 0,
+  "log_missing": 0,
+  "log_broken": 0,
+  "log_flush": {
+   "ok": true,
+   "seq": 4049,
+   "lost": 0
+  },
+  "log_unconfirmed": false,
+  "log_empty": false
+ },
+ "webrtc_transport": {
+  "transport": "lan-udp",
+  "chosen_by": "auto",
+  "reason": "the panel reached this computer over UDP on the LAN, as a real setup's video goes",
+  "limited": null
+ },
+ "ha_transport": {
+  "transport": "lan",
+  "chosen_by": "flag",
+  "reason": "set with --ha-transport lan"
+ },
+ "test_network": {
+  "gateway": {
+   "sent": 40,
+   "received": 40,
+   "min_ms": 0.1,
+   "median_ms": 0.2,
+   "p95_ms": 0.3,
+   "max_ms": 0.4
+  },
+  "panel": {
+   "sent": 40,
+   "received": 40,
+   "min_ms": 2.1,
+   "median_ms": 8.5,
+   "p95_ms": 26.0,
+   "max_ms": 36.3
+  },
+  "link": "wired",
+  "adb_over_network": true,
+  "quiet": true,
+  "tail_ms": 20,
+  "ha_over_lan": true,
+  "carried": [
+   "live updates",
+   "camera video"
+  ],
+  "limited": null
+ },
+ "grade": {
+  "rubric_version": 3,
+  "grade": "C",
+  "meaning": "a good wall panel for typical dashboards without a camera",
+  "capped_by_start": false,
+  "provisional": false,
+  "missing": [],
+  "bands": {
+   "light": {
+    "tap": "good",
+    "scroll": "n/a",
+    "updates": "fluid",
+    "load": "good",
+    "camera": "none",
+    "blocking": "good",
+    "dialog": "good"
+   },
+   "typical-nocam": {
+    "tap": "good",
+    "scroll": "n/a",
+    "updates": "fluid",
+    "load": "good",
+    "camera": "none",
+    "blocking": "good",
+    "dialog": "good"
+   },
+   "typical": {
+    "tap": "good",
+    "scroll": "n/a",
+    "updates": "good",
+    "load": "good",
+    "camera": "slow",
+    "blocking": "poor",
+    "dialog": "good"
+   },
+   "heavy": {
+    "tap": "poor",
+    "scroll": "n/a",
+    "updates": "slow",
+    "load": "good",
+    "camera": "slow",
+    "blocking": "poor",
+    "dialog": "slow"
+   }
+  },
+  "levels": {
+   "light": "fluid",
+   "typical-nocam": "fluid",
+   "typical": null,
+   "heavy": null
+  },
+  "start": {
+   "value": 4088.0,
+   "band": "needs-improvement"
+  },
+  "not_applicable": {
+   "scroll": "this frame has no touch"
+  },
+  "viewport": {
+   "state": "ok",
+   "reason": null
+  },
+  "headline": "lululemon Studio Mirror 1.1: Clarity C, a good wall panel for typical dashboards without a camera. Held back by typical dashboards with a camera: a camera takes 0.7 s to show its first frame and shows 85% of its frames; the main thread is blocked for 0.6 s after the view is drawn."
+ },
+ "graded": {
+  "reference": {
+   "runs": 3,
+   "graded_runs": 3,
+   "start_ms": {
+    "median": 4088.0,
+    "min": 2977.0,
+    "max": 4248.0,
+    "n": 3
+   },
+   "start_errors": [],
+   "engine_uris": [
+    "vitro"
+   ],
+   "android_ttid_ms": {
+    "median": 1223.0,
+    "min": 1210.0,
+    "max": 1311.0,
+    "n": 3
+   },
+   "engine_ready_ms": {
+    "median": 714.0,
+    "min": 710.0,
+    "max": 775.0,
+    "n": 3
+   },
+   "restart_to": "usable",
+   "launch": [
+    "relaunched-by-system"
+   ],
+   "own_page_states": [
+    "reference"
+   ],
+   "orders": [
+    [
+     "light",
+     "typical-nocam",
+     "typical",
+     "heavy"
+    ],
+    [
+     "typical-nocam",
+     "typical",
+     "heavy",
+     "light"
+    ],
+    [
+     "typical",
+     "heavy",
+     "light",
+     "typical-nocam"
+    ]
+   ],
+   "cpu_max_mhz": 1800.0,
+   "cpu_clock_s": 5.0,
+   "bad_page_lines": 0,
+   "lost_scroll_steps": 0,
+   "timed_out": [
+    [
+     1,
+     "heavy"
+    ],
+    [
+     2,
+     "heavy"
+    ],
+    [
+     3,
+     "heavy"
+    ]
+   ],
+   "protocols": [
+    1
+   ],
+   "clarity": [
+    1
+   ],
+   "warmups": [
+    null,
+    null,
+    null
+   ],
+   "tiers": {
+    "light": {
+     "inp_ms": {
+      "median": 64.0,
+      "min": 64.0,
+      "max": 64.0,
+      "n": 3
+     },
+     "input_method": [
+      "vitro-frame"
+     ],
+     "load_ms": {
+      "median": 254.0,
+      "min": 253.0,
+      "max": 259.0,
+      "n": 3
+     },
+     "load_errors": [],
+     "blocking_ms": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "n": 3
+     },
+     "usable_ms": {
+      "median": 254.0,
+      "min": 253.0,
+      "max": 293.0,
+      "n": 3
+     },
+     "drawn_ms": {
+      "median": 189.0,
+      "min": 187.0,
+      "max": 193.0,
+      "n": 3
+     },
+     "cpu_mhz": {
+      "median": 1800.0,
+      "min": 1800.0,
+      "max": 1800.0,
+      "n": 72
+     },
+     "cpu_mhz_by_core": {
+      "0": {
+       "median": 1800.0,
+       "min": 1800.0,
+       "max": 1800.0,
+       "n": 18
+      },
+      "1": {
+       "median": 1800.0,
+       "min": 1800.0,
+       "max": 1800.0,
+       "n": 18
+      },
+      "2": {
+       "median": 1800.0,
+       "min": 1800.0,
+       "max": 1800.0,
+       "n": 18
+      },
+      "3": {
+       "median": 1800.0,
+       "min": 1800.0,
+       "max": 1800.0,
+       "n": 18
+      }
+     },
+     "scroll": {
+      "p95_ms": null,
+      "jank_pct": null,
+      "frozen_pct": null,
+      "fps": null,
+      "n": null
+     },
+     "scroll_bands": [],
+     "scroll_levels": [],
+     "scroll_level": null,
+     "scroll_runs": [],
+     "updates_runs": [
+      {
+       "latency_n": 21,
+       "latency_median_ms": 165.4,
+       "latency_p95_ms": 282.1,
+       "numbers_n": 19,
+       "numbers_p95_ms": 298.8,
+       "switches_n": 2,
+       "switches_p95_ms": 82.1,
+       "frames": {
+        "p95_ms": 16.67,
+        "jank_pct": 0.0,
+        "frozen_pct": 0.0,
+        "fps": 59.97,
+        "n": 19
+       },
+       "sent": 22,
+       "arrived": 22
+      },
+      {
+       "latency_n": 20,
+       "latency_median_ms": 144.5,
+       "latency_p95_ms": 277.8,
+       "numbers_n": 18,
+       "numbers_p95_ms": 311.1,
+       "switches_n": 2,
+       "switches_p95_ms": 27.8,
+       "frames": {
+        "p95_ms": 16.67,
+        "jank_pct": 0.0,
+        "frozen_pct": 0.0,
+        "fps": 59.97,
+        "n": 21
+       },
+       "sent": 22,
+       "arrived": 21
+      },
+      {
+       "latency_n": 21,
+       "latency_median_ms": 152.4,
+       "latency_p95_ms": 235.8,
+       "numbers_n": 19,
+       "numbers_p95_ms": 302.4,
+       "switches_n": 2,
+       "switches_p95_ms": 35.8,
+       "frames": {
+        "p95_ms": 16.67,
+        "jank_pct": 0.0,
+        "frozen_pct": 0.0,
+        "fps": 59.97,
+        "n": 28
+       },
+       "sent": 22,
+       "arrived": 22
+      }
+     ],
+     "scroll_band": null,
+     "scroll_sources": [],
+     "scroll_limited_by": [],
+     "scroll_errors": [
+      "no swipes",
+      "no swipes",
+      "no swipes"
+     ],
+     "scrolled_px": null,
+     "first_scroll_ms": null,
+     "sf_valid": [
+      null,
+      null,
+      null
+     ],
+     "scroll_raf_only": [],
+     "sf_swipes": 0,
+     "swipes_moved": 0,
+     "swipes_at_edge": 0,
+     "updates": {
+      "p95_ms": {
+       "median": 16.67,
+       "min": 16.67,
+       "max": 16.67,
+       "n": 3
+      },
+      "jank_pct": {
+       "median": 0.0,
+       "min": 0.0,
+       "max": 0.0,
+       "n": 3
+      },
+      "frozen_pct": {
+       "median": 0.0,
+       "min": 0.0,
+       "max": 0.0,
+       "n": 3
+      },
+      "fps": {
+       "median": 59.97,
+       "min": 59.97,
+       "max": 59.97,
+       "n": 3
+      },
+      "n": {
+       "median": 21.0,
+       "min": 19.0,
+       "max": 28.0,
+       "n": 3
+      }
+     },
+     "updates_bands": [
+      "good",
+      "good",
+      "good"
+     ],
+     "updates_band": "good",
+     "updates_errors": [],
+     "updates_all_p95_ms": {
+      "median": 16.67,
+      "min": 16.67,
+      "max": 16.67,
+      "n": 3
+     },
+     "latency_p95_ms": {
+      "median": 277.8,
+      "min": 235.8,
+      "max": 282.1,
+      "n": 3
+     },
+     "latency_median_ms": {
+      "median": 152.4,
+      "min": 144.5,
+      "max": 165.4,
+      "n": 3
+     },
+     "numbers_p95_ms": {
+      "median": 302.4,
+      "min": 298.8,
+      "max": 311.1,
+      "n": 3
+     },
+     "switches_p95_ms": {
+      "median": 35.8,
+      "min": 27.8,
+      "max": 82.1,
+      "n": 3
+     },
+     "camera_runs": [],
+     "camera_levels": [],
+     "camera_level": null,
+     "timed_out_runs": 0,
+     "timed_out_tasks": [],
+     "camera_fallback": null,
+     "dialog_runs": [
+      {
+       "n": 3,
+       "failed": 0,
+       "settled_ms": 390.9063739999983,
+       "frames": {
+        "p95_ms": 100.0,
+        "jank_pct": 100.0,
+        "frozen_pct": 0.0,
+        "fps": 16.55,
+        "n": 16
+       },
+       "open_ms": 53.1,
+       "close_ms": 357.8,
+       "longest_frame_ms": 100,
+       "dropped": 42,
+       "modes": [
+        "bottom-sheet"
+       ],
+       "reduced_motion": false,
+       "errors": [],
+       "dialogs": [
+        {
+         "entity": "light.clarity_2",
+         "kind": "light",
+         "open_ms": 40.9,
+         "shown_ms": 390.9,
+         "graph_ms": null,
+         "settled_ms": 390.9063739999983,
+         "close_ms": 339.6,
+         "dropped": 15,
+         "longest_frame_ms": 66.7,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        },
+        {
+         "entity": "climate.clarity_0",
+         "kind": "climate",
+         "open_ms": 53.1,
+         "shown_ms": 369.8,
+         "graph_ms": null,
+         "settled_ms": 369.77461900000344,
+         "close_ms": 340.1,
+         "dropped": 14,
+         "longest_frame_ms": 100,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        },
+        {
+         "entity": "sensor.clarity_10",
+         "kind": "sensor",
+         "open_ms": 37.8,
+         "shown_ms": 337.8,
+         "graph_ms": 387.8,
+         "settled_ms": 387.84243500000593,
+         "close_ms": 357.8,
+         "dropped": 13,
+         "longest_frame_ms": 66.7,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "failed": 0,
+       "settled_ms": 429.47500800000125,
+       "frames": {
+        "p95_ms": 100.0,
+        "jank_pct": 100.0,
+        "frozen_pct": 0.0,
+        "fps": 16.72,
+        "n": 17
+       },
+       "open_ms": 37.5,
+       "close_ms": 390,
+       "longest_frame_ms": 100,
+       "dropped": 44,
+       "modes": [
+        "bottom-sheet"
+       ],
+       "reduced_motion": false,
+       "errors": [],
+       "dialogs": [
+        {
+         "entity": "light.clarity_2",
+         "kind": "light",
+         "open_ms": 37.5,
+         "shown_ms": 387.5,
+         "graph_ms": null,
+         "settled_ms": 387.48237399999925,
+         "close_ms": 340.1,
+         "dropped": 15,
+         "longest_frame_ms": 66.7,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        },
+        {
+         "entity": "climate.clarity_0",
+         "kind": "climate",
+         "open_ms": 36.9,
+         "shown_ms": 353.6,
+         "graph_ms": null,
+         "settled_ms": 353.58044599999994,
+         "close_ms": 339.7,
+         "dropped": 14,
+         "longest_frame_ms": 100,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        },
+        {
+         "entity": "sensor.clarity_10",
+         "kind": "sensor",
+         "open_ms": 29.5,
+         "shown_ms": 379.5,
+         "graph_ms": 429.5,
+         "settled_ms": 429.47500800000125,
+         "close_ms": 390,
+         "dropped": 15,
+         "longest_frame_ms": 66.7,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "failed": 0,
+       "settled_ms": 438.97798899999907,
+       "frames": {
+        "p95_ms": 100.0,
+        "jank_pct": 100.0,
+        "frozen_pct": 0.0,
+        "fps": 16.72,
+        "n": 17
+       },
+       "open_ms": 39,
+       "close_ms": 364.7,
+       "longest_frame_ms": 100,
+       "dropped": 44,
+       "modes": [
+        "bottom-sheet"
+       ],
+       "reduced_motion": false,
+       "errors": [],
+       "dialogs": [
+        {
+         "entity": "light.clarity_2",
+         "kind": "light",
+         "open_ms": 30.8,
+         "shown_ms": 380.8,
+         "graph_ms": null,
+         "settled_ms": 380.79145900000003,
+         "close_ms": 364.7,
+         "dropped": 15,
+         "longest_frame_ms": 66.7,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        },
+        {
+         "entity": "climate.clarity_0",
+         "kind": "climate",
+         "open_ms": 38.6,
+         "shown_ms": 372,
+         "graph_ms": null,
+         "settled_ms": 371.9683999999979,
+         "close_ms": 323.4,
+         "dropped": 15,
+         "longest_frame_ms": 100,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        },
+        {
+         "entity": "sensor.clarity_10",
+         "kind": "sensor",
+         "open_ms": 39,
+         "shown_ms": 372.3,
+         "graph_ms": 439,
+         "settled_ms": 438.97798899999907,
+         "close_ms": 357.8,
+         "dropped": 14,
+         "longest_frame_ms": 66.7,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        }
+       ]
+      }
+     ],
+     "dialog_levels": [
+      "good",
+      "good",
+      "good"
+     ],
+     "dialog_level": "good",
+     "dialog_settled_ms": {
+      "median": 429.48,
+      "min": 390.91,
+      "max": 438.98,
+      "n": 3
+     },
+     "dialog_open_ms": {
+      "median": 39.0,
+      "min": 37.5,
+      "max": 53.1,
+      "n": 3
+     },
+     "dialog_close_ms": {
+      "median": 364.7,
+      "min": 357.8,
+      "max": 390.0,
+      "n": 3
+     },
+     "dialog_errors": [],
+     "dialog_settles_away": [],
+     "updates_levels": [
+      "premium",
+      "fluid",
+      "fluid"
+     ],
+     "updates_level": "fluid",
+     "swipes_during_updates": [],
+     "paint_to_screen_ms": null,
+     "positions": [
+      1,
+      4,
+      3
+     ],
+     "by_position": {
+      "1": [
+       {
+        "scroll_fps": null,
+        "scroll_p95_ms": null,
+        "scroll_level": null,
+        "latency_p95_ms": 282.1,
+        "updates_level": "premium",
+        "inp_ms": 64,
+        "load_ms": 254,
+        "dialog_settled_ms": 390.9063739999983,
+        "dialog_level": "good"
+       }
+      ],
+      "4": [
+       {
+        "scroll_fps": null,
+        "scroll_p95_ms": null,
+        "scroll_level": null,
+        "latency_p95_ms": 277.8,
+        "updates_level": "fluid",
+        "inp_ms": 64,
+        "load_ms": 253,
+        "dialog_settled_ms": 429.47500800000125,
+        "dialog_level": "good"
+       }
+      ],
+      "3": [
+       {
+        "scroll_fps": null,
+        "scroll_p95_ms": null,
+        "scroll_level": null,
+        "latency_p95_ms": 235.8,
+        "updates_level": "fluid",
+        "inp_ms": 64,
+        "load_ms": 259,
+        "dialog_settled_ms": 438.97798899999907,
+        "dialog_level": "good"
+       }
+      ]
+     },
+     "fcp_ms": null,
+     "clock_rtt_ms": [
+      4.1,
+      6,
+      5.6
+     ],
+     "arrivals": [
+      {
+       "sent": 22,
+       "arrived": 22,
+       "wait_p95_ms": 17.1,
+       "wait_max_ms": 20.4,
+       "clock_rtt_ms": 4.1
+      },
+      {
+       "sent": 22,
+       "arrived": 21,
+       "wait_p95_ms": 19.7,
+       "wait_max_ms": 19.8,
+       "clock_rtt_ms": 6
+      },
+      {
+       "sent": 22,
+       "arrived": 22,
+       "wait_p95_ms": 28.4,
+       "wait_max_ms": 42.5,
+       "clock_rtt_ms": 5.6
+      }
+     ],
+     "nodes": [
+      482
+     ],
+     "cards": [
+      20
+     ],
+     "viewport": [
+      [
+       [
+        720,
+        1280
+       ],
+       1.5
+      ]
+     ]
+    },
+    "typical-nocam": {
+     "inp_ms": {
+      "median": 56.0,
+      "min": 48.0,
+      "max": 64.0,
+      "n": 3
+     },
+     "input_method": [
+      "vitro-frame"
+     ],
+     "load_ms": {
+      "median": 262.0,
+      "min": 237.0,
+      "max": 276.0,
+      "n": 3
+     },
+     "load_errors": [],
+     "blocking_ms": {
+      "median": 116.66,
+      "min": 99.99,
+      "max": 133.32,
+      "n": 3
+     },
+     "usable_ms": {
+      "median": 785.0,
+      "min": 756.0,
+      "max": 885.0,
+      "n": 3
+     },
+     "drawn_ms": {
+      "median": 213.0,
+      "min": 172.0,
+      "max": 227.0,
+      "n": 3
+     },
+     "cpu_mhz": {
+      "median": 1800.0,
+      "min": 1800.0,
+      "max": 1800.0,
+      "n": 72
+     },
+     "cpu_mhz_by_core": {
+      "0": {
+       "median": 1800.0,
+       "min": 1800.0,
+       "max": 1800.0,
+       "n": 18
+      },
+      "1": {
+       "median": 1800.0,
+       "min": 1800.0,
+       "max": 1800.0,
+       "n": 18
+      },
+      "2": {
+       "median": 1800.0,
+       "min": 1800.0,
+       "max": 1800.0,
+       "n": 18
+      },
+      "3": {
+       "median": 1800.0,
+       "min": 1800.0,
+       "max": 1800.0,
+       "n": 18
+      }
+     },
+     "scroll": {
+      "p95_ms": null,
+      "jank_pct": null,
+      "frozen_pct": null,
+      "fps": null,
+      "n": null
+     },
+     "scroll_bands": [],
+     "scroll_levels": [],
+     "scroll_level": null,
+     "scroll_runs": [],
+     "updates_runs": [
+      {
+       "latency_n": 20,
+       "latency_median_ms": 108.7,
+       "latency_p95_ms": 308.6,
+       "numbers_n": 18,
+       "numbers_p95_ms": 308.6,
+       "switches_n": 2,
+       "switches_p95_ms": 75.3,
+       "frames": {
+        "p95_ms": 16.67,
+        "jank_pct": 0.0,
+        "frozen_pct": 0.0,
+        "fps": 59.95,
+        "n": 20
+       },
+       "sent": 22,
+       "arrived": 22
+      },
+      {
+       "latency_n": 20,
+       "latency_median_ms": 117.9,
+       "latency_p95_ms": 284.6,
+       "numbers_n": 18,
+       "numbers_p95_ms": 317.9,
+       "switches_n": 2,
+       "switches_p95_ms": 84.6,
+       "frames": {
+        "p95_ms": 16.67,
+        "jank_pct": 0.0,
+        "frozen_pct": 0.0,
+        "fps": 59.95,
+        "n": 30
+       },
+       "sent": 22,
+       "arrived": 21
+      },
+      {
+       "latency_n": 20,
+       "latency_median_ms": 121.0,
+       "latency_p95_ms": 271.0,
+       "numbers_n": 18,
+       "numbers_p95_ms": 321.0,
+       "switches_n": 2,
+       "switches_p95_ms": 71.0,
+       "frames": {
+        "p95_ms": 16.67,
+        "jank_pct": 0.0,
+        "frozen_pct": 0.0,
+        "fps": 60.03,
+        "n": 26
+       },
+       "sent": 22,
+       "arrived": 22
+      }
+     ],
+     "scroll_band": null,
+     "scroll_sources": [],
+     "scroll_limited_by": [],
+     "scroll_errors": [
+      "no swipes",
+      "no swipes",
+      "no swipes"
+     ],
+     "scrolled_px": null,
+     "first_scroll_ms": null,
+     "sf_valid": [
+      null,
+      null,
+      null
+     ],
+     "scroll_raf_only": [],
+     "sf_swipes": 0,
+     "swipes_moved": 0,
+     "swipes_at_edge": 0,
+     "updates": {
+      "p95_ms": {
+       "median": 16.67,
+       "min": 16.67,
+       "max": 16.67,
+       "n": 3
+      },
+      "jank_pct": {
+       "median": 0.0,
+       "min": 0.0,
+       "max": 0.0,
+       "n": 3
+      },
+      "frozen_pct": {
+       "median": 0.0,
+       "min": 0.0,
+       "max": 0.0,
+       "n": 3
+      },
+      "fps": {
+       "median": 59.95,
+       "min": 59.95,
+       "max": 60.03,
+       "n": 3
+      },
+      "n": {
+       "median": 26.0,
+       "min": 20.0,
+       "max": 30.0,
+       "n": 3
+      }
+     },
+     "updates_bands": [
+      "good",
+      "good",
+      "good"
+     ],
+     "updates_band": "good",
+     "updates_errors": [],
+     "updates_all_p95_ms": {
+      "median": 16.67,
+      "min": 16.67,
+      "max": 16.67,
+      "n": 3
+     },
+     "latency_p95_ms": {
+      "median": 284.6,
+      "min": 271.0,
+      "max": 308.6,
+      "n": 3
+     },
+     "latency_median_ms": {
+      "median": 117.9,
+      "min": 108.7,
+      "max": 121.0,
+      "n": 3
+     },
+     "numbers_p95_ms": {
+      "median": 317.9,
+      "min": 308.6,
+      "max": 321.0,
+      "n": 3
+     },
+     "switches_p95_ms": {
+      "median": 75.3,
+      "min": 71.0,
+      "max": 84.6,
+      "n": 3
+     },
+     "camera_runs": [],
+     "camera_levels": [],
+     "camera_level": null,
+     "timed_out_runs": 0,
+     "timed_out_tasks": [],
+     "camera_fallback": null,
+     "dialog_runs": [
+      {
+       "n": 3,
+       "failed": 0,
+       "settled_ms": 421.1725699999952,
+       "frames": {
+        "p95_ms": 116.67,
+        "jank_pct": 100.0,
+        "frozen_pct": 0.0,
+        "fps": 14.75,
+        "n": 15
+       },
+       "open_ms": 42.6,
+       "close_ms": 356.6,
+       "longest_frame_ms": 116.7,
+       "dropped": 46,
+       "modes": [
+        "bottom-sheet"
+       ],
+       "reduced_motion": false,
+       "errors": [],
+       "dialogs": [
+        {
+         "entity": "light.clarity_2",
+         "kind": "light",
+         "open_ms": 42.6,
+         "shown_ms": 375.9,
+         "graph_ms": null,
+         "settled_ms": 375.902860999995,
+         "close_ms": 356.6,
+         "dropped": 15,
+         "longest_frame_ms": 83.3,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        },
+        {
+         "entity": "climate.clarity_0",
+         "kind": "climate",
+         "open_ms": 35.4,
+         "shown_ms": 402.1,
+         "graph_ms": null,
+         "settled_ms": 402.05349299999943,
+         "close_ms": 339.9,
+         "dropped": 17,
+         "longest_frame_ms": 116.7,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        },
+        {
+         "entity": "sensor.clarity_10",
+         "kind": "sensor",
+         "open_ms": 37.8,
+         "shown_ms": 354.5,
+         "graph_ms": 421.2,
+         "settled_ms": 421.1725699999952,
+         "close_ms": 306.3,
+         "dropped": 14,
+         "longest_frame_ms": 66.7,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "failed": 0,
+       "settled_ms": 404.6027600000016,
+       "frames": {
+        "p95_ms": 100.0,
+        "jank_pct": 100.0,
+        "frozen_pct": 0.0,
+        "fps": 15.0,
+        "n": 14
+       },
+       "open_ms": 37.5,
+       "close_ms": 356.2,
+       "longest_frame_ms": 100,
+       "dropped": 42,
+       "modes": [
+        "bottom-sheet"
+       ],
+       "reduced_motion": false,
+       "errors": [],
+       "dialogs": [
+        {
+         "entity": "light.clarity_2",
+         "kind": "light",
+         "open_ms": 33.4,
+         "shown_ms": 350,
+         "graph_ms": null,
+         "settled_ms": 350.0227989999985,
+         "close_ms": 356.2,
+         "dropped": 14,
+         "longest_frame_ms": 66.7,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        },
+        {
+         "entity": "climate.clarity_0",
+         "kind": "climate",
+         "open_ms": 37.5,
+         "shown_ms": 337.5,
+         "graph_ms": null,
+         "settled_ms": 337.45101300000533,
+         "close_ms": 339.7,
+         "dropped": 14,
+         "longest_frame_ms": 100,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        },
+        {
+         "entity": "sensor.clarity_10",
+         "kind": "sensor",
+         "open_ms": 21.3,
+         "shown_ms": 337.9,
+         "graph_ms": 404.6,
+         "settled_ms": 404.6027600000016,
+         "close_ms": 305.7,
+         "dropped": 14,
+         "longest_frame_ms": 83.3,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "failed": 0,
+       "settled_ms": 421.1446309999883,
+       "frames": {
+        "p95_ms": 100.0,
+        "jank_pct": 100.0,
+        "frozen_pct": 0.0,
+        "fps": 15.0,
+        "n": 14
+       },
+       "open_ms": 37.8,
+       "close_ms": 339.9,
+       "longest_frame_ms": 100,
+       "dropped": 42,
+       "modes": [
+        "bottom-sheet"
+       ],
+       "reduced_motion": false,
+       "errors": [],
+       "dialogs": [
+        {
+         "entity": "light.clarity_2",
+         "kind": "light",
+         "open_ms": 37.3,
+         "shown_ms": 353.9,
+         "graph_ms": null,
+         "settled_ms": 353.92789300000004,
+         "close_ms": 306.5,
+         "dropped": 14,
+         "longest_frame_ms": 66.7,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        },
+        {
+         "entity": "climate.clarity_0",
+         "kind": "climate",
+         "open_ms": 36.6,
+         "shown_ms": 336.6,
+         "graph_ms": null,
+         "settled_ms": 336.5663490000006,
+         "close_ms": 339.9,
+         "dropped": 14,
+         "longest_frame_ms": 100,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        },
+        {
+         "entity": "sensor.clarity_10",
+         "kind": "sensor",
+         "open_ms": 37.8,
+         "shown_ms": 354.5,
+         "graph_ms": 421.1,
+         "settled_ms": 421.1446309999883,
+         "close_ms": 306.4,
+         "dropped": 14,
+         "longest_frame_ms": 66.7,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        }
+       ]
+      }
+     ],
+     "dialog_levels": [
+      "good",
+      "good",
+      "good"
+     ],
+     "dialog_level": "good",
+     "dialog_settled_ms": {
+      "median": 421.14,
+      "min": 404.6,
+      "max": 421.17,
+      "n": 3
+     },
+     "dialog_open_ms": {
+      "median": 37.8,
+      "min": 37.5,
+      "max": 42.6,
+      "n": 3
+     },
+     "dialog_close_ms": {
+      "median": 356.2,
+      "min": 339.9,
+      "max": 356.6,
+      "n": 3
+     },
+     "dialog_errors": [],
+     "dialog_settles_away": [],
+     "updates_levels": [
+      "fluid",
+      "fluid",
+      "fluid"
+     ],
+     "updates_level": "fluid",
+     "swipes_during_updates": [],
+     "paint_to_screen_ms": null,
+     "positions": [
+      2,
+      1,
+      4
+     ],
+     "by_position": {
+      "2": [
+       {
+        "scroll_fps": null,
+        "scroll_p95_ms": null,
+        "scroll_level": null,
+        "latency_p95_ms": 308.6,
+        "updates_level": "fluid",
+        "inp_ms": 48,
+        "load_ms": 276,
+        "dialog_settled_ms": 421.1725699999952,
+        "dialog_level": "good"
+       }
+      ],
+      "1": [
+       {
+        "scroll_fps": null,
+        "scroll_p95_ms": null,
+        "scroll_level": null,
+        "latency_p95_ms": 284.6,
+        "updates_level": "fluid",
+        "inp_ms": 64,
+        "load_ms": 262,
+        "dialog_settled_ms": 404.6027600000016,
+        "dialog_level": "good"
+       }
+      ],
+      "4": [
+       {
+        "scroll_fps": null,
+        "scroll_p95_ms": null,
+        "scroll_level": null,
+        "latency_p95_ms": 271.0,
+        "updates_level": "fluid",
+        "inp_ms": 56,
+        "load_ms": 237,
+        "dialog_settled_ms": 421.1446309999883,
+        "dialog_level": "good"
+       }
+      ]
+     },
+     "fcp_ms": null,
+     "clock_rtt_ms": [
+      5.1,
+      6.8,
+      5.9
+     ],
+     "arrivals": [
+      {
+       "sent": 22,
+       "arrived": 22,
+       "wait_p95_ms": 17.2,
+       "wait_max_ms": 17.4,
+       "clock_rtt_ms": 5.1
+      },
+      {
+       "sent": 22,
+       "arrived": 21,
+       "wait_p95_ms": 31.6,
+       "wait_max_ms": 33.3,
+       "clock_rtt_ms": 6.8
+      },
+      {
+       "sent": 22,
+       "arrived": 22,
+       "wait_p95_ms": 21.4,
+       "wait_max_ms": 39.3,
+       "clock_rtt_ms": 5.9
+      }
+     ],
+     "nodes": [
+      859,
+      1074
+     ],
+     "cards": [
+      50
+     ],
+     "viewport": [
+      [
+       [
+        720,
+        1280
+       ],
+       1.5
+      ]
+     ]
+    },
+    "typical": {
+     "inp_ms": {
+      "median": 136.0,
+      "min": 136.0,
+      "max": 152.0,
+      "n": 3
+     },
+     "input_method": [
+      "vitro-frame"
+     ],
+     "load_ms": {
+      "median": 251.0,
+      "min": 229.0,
+      "max": 265.0,
+      "n": 3
+     },
+     "load_errors": [],
+     "blocking_ms": {
+      "median": 616.69,
+      "min": 316.68,
+      "max": 716.44,
+      "n": 3
+     },
+     "usable_ms": {
+      "median": 2894.0,
+      "min": 1288.0,
+      "max": 2956.0,
+      "n": 3
+     },
+     "drawn_ms": {
+      "median": 216.0,
+      "min": 180.0,
+      "max": 219.0,
+      "n": 3
+     },
+     "cpu_mhz": {
+      "median": 1800.0,
+      "min": 1800.0,
+      "max": 1800.0,
+      "n": 108
+     },
+     "cpu_mhz_by_core": {
+      "0": {
+       "median": 1800.0,
+       "min": 1800.0,
+       "max": 1800.0,
+       "n": 27
+      },
+      "1": {
+       "median": 1800.0,
+       "min": 1800.0,
+       "max": 1800.0,
+       "n": 27
+      },
+      "2": {
+       "median": 1800.0,
+       "min": 1800.0,
+       "max": 1800.0,
+       "n": 27
+      },
+      "3": {
+       "median": 1800.0,
+       "min": 1800.0,
+       "max": 1800.0,
+       "n": 27
+      }
+     },
+     "scroll": {
+      "p95_ms": null,
+      "jank_pct": null,
+      "frozen_pct": null,
+      "fps": null,
+      "n": null
+     },
+     "scroll_bands": [],
+     "scroll_levels": [],
+     "scroll_level": null,
+     "scroll_runs": [],
+     "updates_runs": [
+      {
+       "latency_n": 21,
+       "latency_median_ms": 101.5,
+       "latency_p95_ms": 134.9,
+       "numbers_n": 19,
+       "numbers_p95_ms": 168.2,
+       "switches_n": 2,
+       "switches_p95_ms": 134.9,
+       "frames": {
+        "p95_ms": 50.0,
+        "jank_pct": 20.0,
+        "frozen_pct": 0.0,
+        "fps": 42.84,
+        "n": 25
+       },
+       "sent": 22,
+       "arrived": 22
+      },
+      {
+       "latency_n": 21,
+       "latency_median_ms": 115.7,
+       "latency_p95_ms": 132.4,
+       "numbers_n": 19,
+       "numbers_p95_ms": 149.0,
+       "switches_n": 2,
+       "switches_p95_ms": 32.4,
+       "frames": {
+        "p95_ms": 50.0,
+        "jank_pct": 34.78,
+        "frozen_pct": 0.0,
+        "fps": 38.35,
+        "n": 23
+       },
+       "sent": 22,
+       "arrived": 22
+      },
+      {
+       "latency_n": 21,
+       "latency_median_ms": 86.2,
+       "latency_p95_ms": 152.9,
+       "numbers_n": 19,
+       "numbers_p95_ms": 169.6,
+       "switches_n": 2,
+       "switches_p95_ms": 86.2,
+       "frames": {
+        "p95_ms": 66.67,
+        "jank_pct": 22.22,
+        "frozen_pct": 0.0,
+        "fps": 39.98,
+        "n": 18
+       },
+       "sent": 22,
+       "arrived": 22
+      }
+     ],
+     "scroll_band": null,
+     "scroll_sources": [],
+     "scroll_limited_by": [],
+     "scroll_errors": [
+      "no swipes",
+      "no swipes",
+      "no swipes"
+     ],
+     "scrolled_px": null,
+     "first_scroll_ms": null,
+     "sf_valid": [
+      null,
+      null,
+      null
+     ],
+     "scroll_raf_only": [],
+     "sf_swipes": 0,
+     "swipes_moved": 0,
+     "swipes_at_edge": 0,
+     "updates": {
+      "p95_ms": {
+       "median": 50.0,
+       "min": 50.0,
+       "max": 66.67,
+       "n": 3
+      },
+      "jank_pct": {
+       "median": 22.22,
+       "min": 20.0,
+       "max": 34.78,
+       "n": 3
+      },
+      "frozen_pct": {
+       "median": 0.0,
+       "min": 0.0,
+       "max": 0.0,
+       "n": 3
+      },
+      "fps": {
+       "median": 39.98,
+       "min": 38.35,
+       "max": 42.84,
+       "n": 3
+      },
+      "n": {
+       "median": 23.0,
+       "min": 18.0,
+       "max": 25.0,
+       "n": 3
+      }
+     },
+     "updates_bands": [
+      "poor",
+      "poor",
+      "poor"
+     ],
+     "updates_band": "poor",
+     "updates_errors": [],
+     "updates_all_p95_ms": {
+      "median": 33.33,
+      "min": 33.33,
+      "max": 50.0,
+      "n": 3
+     },
+     "latency_p95_ms": {
+      "median": 134.9,
+      "min": 132.4,
+      "max": 152.9,
+      "n": 3
+     },
+     "latency_median_ms": {
+      "median": 101.5,
+      "min": 86.2,
+      "max": 115.7,
+      "n": 3
+     },
+     "numbers_p95_ms": {
+      "median": 168.2,
+      "min": 149.0,
+      "max": 169.6,
+      "n": 3
+     },
+     "switches_p95_ms": {
+      "median": 86.2,
+      "min": 32.4,
+      "max": 134.9,
+      "n": 3
+     },
+     "camera_runs": [
+      {
+       "path": "web_rtc",
+       "transports": [
+        "web_rtc"
+       ],
+       "fallbacks": [
+        null
+       ],
+       "first_frame_ms": 646.9,
+       "shown_pct": 86.4,
+       "max_gap_ms": 200.1,
+       "stall_total_ms": 0,
+       "uncovered_ms": 0.0,
+       "streams": 1,
+       "expected": 1,
+       "window_ms": 30000,
+       "detail": [
+        {
+         "w": null,
+         "h": null,
+         "first_frame_ms": 646.9,
+         "shown_pct": 86.4,
+         "max_gap_ms": 200.1,
+         "stall_total_ms": 0,
+         "stall_presented": null,
+         "frames": 389,
+         "decoded": null,
+         "dropped": null,
+         "waiting": null,
+         "source": "vitro-frames",
+         "webrtc": null,
+         "others": [],
+         "gaps_source": "vitro-frames (freeze rule)",
+         "callback_gaps": null,
+         "span_ms": 30000,
+         "stalls_at": [],
+         "transport": "web_rtc",
+         "errors": [],
+         "freezes": 0
+        }
+       ],
+       "fetches": null,
+       "media": {
+        "codecs": [
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder"
+        ],
+        "flushes": 0,
+        "eos": 0
+       }
+      },
+      {
+       "path": "web_rtc",
+       "transports": [
+        "web_rtc"
+       ],
+       "fallbacks": [
+        null
+       ],
+       "first_frame_ms": 658.7,
+       "shown_pct": 84.9,
+       "max_gap_ms": 201.3,
+       "stall_total_ms": 0,
+       "uncovered_ms": 0.0,
+       "streams": 1,
+       "expected": 1,
+       "window_ms": 30000,
+       "detail": [
+        {
+         "w": null,
+         "h": null,
+         "first_frame_ms": 658.7,
+         "shown_pct": 84.9,
+         "max_gap_ms": 201.3,
+         "stall_total_ms": 0,
+         "stall_presented": null,
+         "frames": 382,
+         "decoded": null,
+         "dropped": null,
+         "waiting": null,
+         "source": "vitro-frames",
+         "webrtc": null,
+         "others": [],
+         "gaps_source": "vitro-frames (freeze rule)",
+         "callback_gaps": null,
+         "span_ms": 30000,
+         "stalls_at": [],
+         "transport": "web_rtc",
+         "errors": [],
+         "freezes": 0
+        }
+       ],
+       "fetches": null,
+       "media": {
+        "codecs": [
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder"
+        ],
+        "flushes": 0,
+        "eos": 0
+       }
+      },
+      {
+       "path": "web_rtc",
+       "transports": [
+        "web_rtc"
+       ],
+       "fallbacks": [
+        null
+       ],
+       "first_frame_ms": 670,
+       "shown_pct": 84.2,
+       "max_gap_ms": 212.7,
+       "stall_total_ms": 0,
+       "uncovered_ms": 0.0,
+       "streams": 1,
+       "expected": 1,
+       "window_ms": 30000,
+       "detail": [
+        {
+         "w": null,
+         "h": null,
+         "first_frame_ms": 670,
+         "shown_pct": 84.2,
+         "max_gap_ms": 212.7,
+         "stall_total_ms": 0,
+         "stall_presented": null,
+         "frames": 379,
+         "decoded": null,
+         "dropped": null,
+         "waiting": null,
+         "source": "vitro-frames",
+         "webrtc": null,
+         "others": [],
+         "gaps_source": "vitro-frames (freeze rule)",
+         "callback_gaps": null,
+         "span_ms": 30000,
+         "stalls_at": [],
+         "transport": "web_rtc",
+         "errors": [],
+         "freezes": 0
+        }
+       ],
+       "fetches": null,
+       "media": {
+        "codecs": [
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder"
+        ],
+        "flushes": 0,
+        "eos": 0
+       }
+      }
+     ],
+     "camera_levels": [
+      "fluid",
+      "slow",
+      "slow"
+     ],
+     "camera_level": "slow",
+     "timed_out_runs": 0,
+     "timed_out_tasks": [],
+     "camera_fallback": {
+      "path": "hls",
+      "runs": [
+       {
+        "path": "hls",
+        "transports": [
+         "hls"
+        ],
+        "fallbacks": [
+         null
+        ],
+        "first_frame_ms": 2508.2,
+        "shown_pct": 100,
+        "max_gap_ms": 158.1,
+        "stall_total_ms": 0,
+        "uncovered_ms": 0.0,
+        "streams": 1,
+        "expected": 1,
+        "window_ms": 30000,
+        "detail": [
+         {
+          "w": null,
+          "h": null,
+          "first_frame_ms": 2508.2,
+          "shown_pct": 100,
+          "max_gap_ms": 158.1,
+          "stall_total_ms": 0,
+          "stall_presented": null,
+          "frames": 450,
+          "decoded": null,
+          "dropped": null,
+          "waiting": null,
+          "source": "vitro-frames",
+          "webrtc": null,
+          "others": [],
+          "gaps_source": "vitro-frames (gaps over 500 ms)",
+          "callback_gaps": null,
+          "span_ms": 30000,
+          "stalls_at": [],
+          "transport": "hls",
+          "errors": [],
+          "freezes": null
+         }
+        ],
+        "fetches": null,
+        "view": "typical-hls",
+        "media": {
+         "codecs": [
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder"
+         ],
+         "flushes": 0,
+         "eos": 0
+        },
+        "error": null
+       },
+       {
+        "path": "hls",
+        "transports": [
+         "hls"
+        ],
+        "fallbacks": [
+         null
+        ],
+        "first_frame_ms": 2517.6,
+        "shown_pct": 100,
+        "max_gap_ms": 161,
+        "stall_total_ms": 0,
+        "uncovered_ms": 0.0,
+        "streams": 1,
+        "expected": 1,
+        "window_ms": 30000,
+        "detail": [
+         {
+          "w": null,
+          "h": null,
+          "first_frame_ms": 2517.6,
+          "shown_pct": 100,
+          "max_gap_ms": 161,
+          "stall_total_ms": 0,
+          "stall_presented": null,
+          "frames": 450,
+          "decoded": null,
+          "dropped": null,
+          "waiting": null,
+          "source": "vitro-frames",
+          "webrtc": null,
+          "others": [],
+          "gaps_source": "vitro-frames (gaps over 500 ms)",
+          "callback_gaps": null,
+          "span_ms": 30000,
+          "stalls_at": [],
+          "transport": "hls",
+          "errors": [],
+          "freezes": null
+         }
+        ],
+        "fetches": null,
+        "view": "typical-hls",
+        "media": {
+         "codecs": [
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder"
+         ],
+         "flushes": 0,
+         "eos": 0
+        },
+        "error": null
+       },
+       {
+        "path": "hls",
+        "transports": [
+         "hls"
+        ],
+        "fallbacks": [
+         null
+        ],
+        "first_frame_ms": 2484.1,
+        "shown_pct": 100,
+        "max_gap_ms": 152.5,
+        "stall_total_ms": 0,
+        "uncovered_ms": 0.0,
+        "streams": 1,
+        "expected": 1,
+        "window_ms": 30000,
+        "detail": [
+         {
+          "w": null,
+          "h": null,
+          "first_frame_ms": 2484.1,
+          "shown_pct": 100,
+          "max_gap_ms": 152.5,
+          "stall_total_ms": 0,
+          "stall_presented": null,
+          "frames": 450,
+          "decoded": null,
+          "dropped": null,
+          "waiting": null,
+          "source": "vitro-frames",
+          "webrtc": null,
+          "others": [],
+          "gaps_source": "vitro-frames (gaps over 500 ms)",
+          "callback_gaps": null,
+          "span_ms": 30000,
+          "stalls_at": [],
+          "transport": "hls",
+          "errors": [],
+          "freezes": null
+         }
+        ],
+        "fetches": null,
+        "view": "typical-hls",
+        "media": {
+         "codecs": [
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder"
+         ],
+         "flushes": 0,
+         "eos": 0
+        },
+        "error": null
+       }
+      ],
+      "levels": [
+       "fluid",
+       "fluid",
+       "fluid"
+      ],
+      "level": "fluid"
+     },
+     "dialog_runs": [
+      {
+       "n": 3,
+       "failed": 0,
+       "settled_ms": 503.1896799999813,
+       "frames": {
+        "p95_ms": 150.0,
+        "jank_pct": 100.0,
+        "frozen_pct": 0.0,
+        "fps": 10.15,
+        "n": 11
+       },
+       "open_ms": 49,
+       "close_ms": 456,
+       "longest_frame_ms": 150,
+       "dropped": 54,
+       "modes": [
+        "bottom-sheet"
+       ],
+       "reduced_motion": false,
+       "errors": [],
+       "dialogs": [
+        {
+         "entity": "light.clarity_2",
+         "kind": "light",
+         "open_ms": 33,
+         "shown_ms": 416.4,
+         "graph_ms": null,
+         "settled_ms": 416.35115700002643,
+         "close_ms": 324.9,
+         "dropped": 19,
+         "longest_frame_ms": 116.7,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        },
+        {
+         "entity": "climate.clarity_0",
+         "kind": "climate",
+         "open_ms": 49,
+         "shown_ms": 382.3,
+         "graph_ms": null,
+         "settled_ms": 382.29725800000597,
+         "close_ms": 358.4,
+         "dropped": 17,
+         "longest_frame_ms": 150,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        },
+        {
+         "entity": "sensor.clarity_10",
+         "kind": "sensor",
+         "open_ms": 36.5,
+         "shown_ms": 403.2,
+         "graph_ms": 503.2,
+         "settled_ms": 503.1896799999813,
+         "close_ms": 456,
+         "dropped": 18,
+         "longest_frame_ms": 116.7,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "failed": 0,
+       "settled_ms": 513.0279940000037,
+       "frames": {
+        "p95_ms": 166.67,
+        "jank_pct": 100.0,
+        "frozen_pct": 0.0,
+        "fps": 10.31,
+        "n": 11
+       },
+       "open_ms": 46.4,
+       "close_ms": 455.4,
+       "longest_frame_ms": 166.7,
+       "dropped": 53,
+       "modes": [
+        "bottom-sheet"
+       ],
+       "reduced_motion": false,
+       "errors": [],
+       "dialogs": [
+        {
+         "entity": "light.clarity_2",
+         "kind": "light",
+         "open_ms": 39.3,
+         "shown_ms": 422.6,
+         "graph_ms": null,
+         "settled_ms": 422.5994110000029,
+         "close_ms": 327.8,
+         "dropped": 19,
+         "longest_frame_ms": 133.3,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        },
+        {
+         "entity": "climate.clarity_0",
+         "kind": "climate",
+         "open_ms": 34.6,
+         "shown_ms": 351.3,
+         "graph_ms": null,
+         "settled_ms": 351.2821660000045,
+         "close_ms": 383.3,
+         "dropped": 16,
+         "longest_frame_ms": 166.7,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        },
+        {
+         "entity": "sensor.clarity_10",
+         "kind": "sensor",
+         "open_ms": 46.4,
+         "shown_ms": 413,
+         "graph_ms": 513,
+         "settled_ms": 513.0279940000037,
+         "close_ms": 455.4,
+         "dropped": 18,
+         "longest_frame_ms": 116.7,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "failed": 0,
+       "settled_ms": 503.3204820000028,
+       "frames": {
+        "p95_ms": 166.67,
+        "jank_pct": 100.0,
+        "frozen_pct": 0.0,
+        "fps": 10.16,
+        "n": 11
+       },
+       "open_ms": 67.4,
+       "close_ms": 437.7,
+       "longest_frame_ms": 166.7,
+       "dropped": 54,
+       "modes": [
+        "bottom-sheet"
+       ],
+       "reduced_motion": false,
+       "errors": [],
+       "dialogs": [
+        {
+         "entity": "light.clarity_2",
+         "kind": "light",
+         "open_ms": 57.8,
+         "shown_ms": 441.1,
+         "graph_ms": null,
+         "settled_ms": 441.14887000000454,
+         "close_ms": 321.8,
+         "dropped": 19,
+         "longest_frame_ms": 133.3,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        },
+        {
+         "entity": "climate.clarity_0",
+         "kind": "climate",
+         "open_ms": 67.4,
+         "shown_ms": 400.7,
+         "graph_ms": null,
+         "settled_ms": 400.719127999997,
+         "close_ms": 437.7,
+         "dropped": 17,
+         "longest_frame_ms": 166.7,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        },
+        {
+         "entity": "sensor.clarity_10",
+         "kind": "sensor",
+         "open_ms": 36.7,
+         "shown_ms": 403.3,
+         "graph_ms": 503.3,
+         "settled_ms": 503.3204820000028,
+         "close_ms": 425.5,
+         "dropped": 18,
+         "longest_frame_ms": 116.7,
+         "show_duration_ms": 300,
+         "error": null,
+         "close_error": null
+        }
+       ]
+      }
+     ],
+     "dialog_levels": [
+      "good",
+      "good",
+      "good"
+     ],
+     "dialog_level": "good",
+     "dialog_settled_ms": {
+      "median": 503.32,
+      "min": 503.19,
+      "max": 513.03,
+      "n": 3
+     },
+     "dialog_open_ms": {
+      "median": 49.0,
+      "min": 46.4,
+      "max": 67.4,
+      "n": 3
+     },
+     "dialog_close_ms": {
+      "median": 455.4,
+      "min": 437.7,
+      "max": 456.0,
+      "n": 3
+     },
+     "dialog_errors": [],
+     "dialog_settles_away": [],
+     "updates_levels": [
+      "good",
+      "good",
+      "good"
+     ],
+     "updates_level": "good",
+     "swipes_during_updates": [],
+     "paint_to_screen_ms": null,
+     "positions": [
+      3,
+      2,
+      1
+     ],
+     "by_position": {
+      "3": [
+       {
+        "scroll_fps": null,
+        "scroll_p95_ms": null,
+        "scroll_level": null,
+        "latency_p95_ms": 134.9,
+        "updates_level": "good",
+        "inp_ms": 136,
+        "load_ms": 251,
+        "dialog_settled_ms": 503.1896799999813,
+        "dialog_level": "good"
+       }
+      ],
+      "2": [
+       {
+        "scroll_fps": null,
+        "scroll_p95_ms": null,
+        "scroll_level": null,
+        "latency_p95_ms": 132.4,
+        "updates_level": "good",
+        "inp_ms": 152,
+        "load_ms": 229,
+        "dialog_settled_ms": 513.0279940000037,
+        "dialog_level": "good"
+       }
+      ],
+      "1": [
+       {
+        "scroll_fps": null,
+        "scroll_p95_ms": null,
+        "scroll_level": null,
+        "latency_p95_ms": 152.9,
+        "updates_level": "good",
+        "inp_ms": 136,
+        "load_ms": 265,
+        "dialog_settled_ms": 503.3204820000028,
+        "dialog_level": "good"
+       }
+      ]
+     },
+     "fcp_ms": null,
+     "clock_rtt_ms": [
+      4.5,
+      8.2,
+      6.2
+     ],
+     "arrivals": [
+      {
+       "sent": 22,
+       "arrived": 22,
+       "wait_p95_ms": 78.0,
+       "wait_max_ms": 85.0,
+       "clock_rtt_ms": 4.5
+      },
+      {
+       "sent": 22,
+       "arrived": 22,
+       "wait_p95_ms": 66.8,
+       "wait_max_ms": 77.2,
+       "clock_rtt_ms": 8.2
+      },
+      {
+       "sent": 22,
+       "arrived": 22,
+       "wait_p95_ms": 44.2,
+       "wait_max_ms": 68.4,
+       "clock_rtt_ms": 6.2
+      }
+     ],
+     "nodes": [
+      862,
+      1412,
+      1454
+     ],
+     "cards": [
+      50
+     ],
+     "viewport": [
+      [
+       [
+        720,
+        1280
+       ],
+       1.5
+      ]
+     ]
+    },
+    "heavy": {
+     "inp_ms": {
+      "median": 300100.0,
+      "min": 300100.0,
+      "max": 300100.0,
+      "n": 3
+     },
+     "input_method": [],
+     "load_ms": {
+      "median": 351.0,
+      "min": 299.0,
+      "max": 391.0,
+      "n": 3
+     },
+     "load_errors": [],
+     "blocking_ms": {
+      "median": 300100.0,
+      "min": 300100.0,
+      "max": 300100.0,
+      "n": 3
+     },
+     "usable_ms": null,
+     "drawn_ms": {
+      "median": 302.0,
+      "min": 250.0,
+      "max": 342.0,
+      "n": 3
+     },
+     "cpu_mhz": {
+      "median": 1800.0,
+      "min": 1800.0,
+      "max": 1800.0,
+      "n": 708
+     },
+     "cpu_mhz_by_core": {
+      "0": {
+       "median": 1800.0,
+       "min": 1800.0,
+       "max": 1800.0,
+       "n": 177
+      },
+      "1": {
+       "median": 1800.0,
+       "min": 1800.0,
+       "max": 1800.0,
+       "n": 177
+      },
+      "2": {
+       "median": 1800.0,
+       "min": 1800.0,
+       "max": 1800.0,
+       "n": 177
+      },
+      "3": {
+       "median": 1800.0,
+       "min": 1800.0,
+       "max": 1800.0,
+       "n": 177
+      }
+     },
+     "scroll": {
+      "p95_ms": null,
+      "jank_pct": null,
+      "frozen_pct": null,
+      "fps": null,
+      "n": {
+       "median": 0.0,
+       "min": 0.0,
+       "max": 0.0,
+       "n": 3
+      }
+     },
+     "scroll_bands": [
+      null,
+      null,
+      null
+     ],
+     "scroll_levels": [
+      "slow",
+      "slow",
+      "slow"
+     ],
+     "scroll_level": "slow",
+     "scroll_runs": [
+      {
+       "p95_ms": null,
+       "jank_pct": null,
+       "frozen_pct": null,
+       "fps": null,
+       "n": 0,
+       "timed_out": true
+      },
+      {
+       "p95_ms": null,
+       "jank_pct": null,
+       "frozen_pct": null,
+       "fps": null,
+       "n": 0,
+       "timed_out": true
+      },
+      {
+       "p95_ms": null,
+       "jank_pct": null,
+       "frozen_pct": null,
+       "fps": null,
+       "n": 0,
+       "timed_out": true
+      }
+     ],
+     "updates_runs": [
+      {
+       "timed_out": true
+      },
+      {
+       "timed_out": true
+      },
+      {
+       "timed_out": true
+      }
+     ],
+     "scroll_band": null,
+     "scroll_sources": [
+      "timed out"
+     ],
+     "scroll_limited_by": [],
+     "scroll_errors": [],
+     "scrolled_px": null,
+     "first_scroll_ms": null,
+     "sf_valid": [
+      null,
+      null,
+      null
+     ],
+     "scroll_raf_only": [
+      false,
+      false,
+      false
+     ],
+     "sf_swipes": 0,
+     "swipes_moved": 0,
+     "swipes_at_edge": 0,
+     "updates": {
+      "p95_ms": null,
+      "jank_pct": null,
+      "frozen_pct": null,
+      "fps": null,
+      "n": null
+     },
+     "updates_bands": [],
+     "updates_band": null,
+     "updates_errors": [],
+     "updates_all_p95_ms": null,
+     "latency_p95_ms": null,
+     "latency_median_ms": null,
+     "camera_runs": [
+      {
+       "timed_out": true,
+       "first_frame_ms": null,
+       "shown_pct": null,
+       "max_gap_ms": null,
+       "stall_total_ms": null,
+       "streams": 0,
+       "detail": [],
+       "media": {
+        "codecs": [
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder"
+        ],
+        "flushes": 0,
+        "eos": 0
+       }
+      },
+      {
+       "timed_out": true,
+       "first_frame_ms": null,
+       "shown_pct": null,
+       "max_gap_ms": null,
+       "stall_total_ms": null,
+       "streams": 0,
+       "detail": [],
+       "media": {
+        "codecs": [
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder"
+        ],
+        "flushes": 0,
+        "eos": 0
+       }
+      },
+      {
+       "timed_out": true,
+       "first_frame_ms": null,
+       "shown_pct": null,
+       "max_gap_ms": null,
+       "stall_total_ms": null,
+       "streams": 0,
+       "detail": [],
+       "media": {
+        "codecs": [
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder"
+        ],
+        "flushes": 0,
+        "eos": 0
+       }
+      }
+     ],
+     "camera_levels": [
+      "slow",
+      "slow",
+      "slow"
+     ],
+     "camera_level": "slow",
+     "timed_out_runs": 3,
+     "timed_out_tasks": [
+      "blocking",
+      "camera",
+      "dialog",
+      "scroll",
+      "tap",
+      "updates"
+     ],
+     "camera_fallback": {
+      "path": "hls",
+      "runs": [
+       {
+        "path": "hls",
+        "transports": [
+         "hls",
+         "hls",
+         "hls",
+         "hls"
+        ],
+        "fallbacks": [
+         null,
+         null,
+         null,
+         null
+        ],
+        "first_frame_ms": 2716.5,
+        "shown_pct": 100,
+        "max_gap_ms": 215.5,
+        "stall_total_ms": 0,
+        "uncovered_ms": 0.0,
+        "streams": 4,
+        "expected": 4,
+        "window_ms": 30000,
+        "detail": [
+         {
+          "w": null,
+          "h": null,
+          "first_frame_ms": 2529.3,
+          "shown_pct": 100,
+          "max_gap_ms": 190.6,
+          "stall_total_ms": 0,
+          "stall_presented": null,
+          "frames": 450,
+          "decoded": null,
+          "dropped": null,
+          "waiting": null,
+          "source": "vitro-frames",
+          "webrtc": null,
+          "others": [],
+          "gaps_source": "vitro-frames (gaps over 500 ms)",
+          "callback_gaps": null,
+          "span_ms": 30000,
+          "stalls_at": [],
+          "transport": "hls",
+          "errors": [],
+          "freezes": null
+         },
+         {
+          "w": null,
+          "h": null,
+          "first_frame_ms": 2640.5,
+          "shown_pct": 100,
+          "max_gap_ms": 186.9,
+          "stall_total_ms": 0,
+          "stall_presented": null,
+          "frames": 450,
+          "decoded": null,
+          "dropped": null,
+          "waiting": null,
+          "source": "vitro-frames",
+          "webrtc": null,
+          "others": [],
+          "gaps_source": "vitro-frames (gaps over 500 ms)",
+          "callback_gaps": null,
+          "span_ms": 30000,
+          "stalls_at": [],
+          "transport": "hls",
+          "errors": [],
+          "freezes": null
+         },
+         {
+          "w": null,
+          "h": null,
+          "first_frame_ms": 2715,
+          "shown_pct": 100,
+          "max_gap_ms": 215.5,
+          "stall_total_ms": 0,
+          "stall_presented": null,
+          "frames": 450,
+          "decoded": null,
+          "dropped": null,
+          "waiting": null,
+          "source": "vitro-frames",
+          "webrtc": null,
+          "others": [],
+          "gaps_source": "vitro-frames (gaps over 500 ms)",
+          "callback_gaps": null,
+          "span_ms": 30000,
+          "stalls_at": [],
+          "transport": "hls",
+          "errors": [],
+          "freezes": null
+         },
+         {
+          "w": null,
+          "h": null,
+          "first_frame_ms": 2716.5,
+          "shown_pct": 100,
+          "max_gap_ms": 209.4,
+          "stall_total_ms": 0,
+          "stall_presented": null,
+          "frames": 451,
+          "decoded": null,
+          "dropped": null,
+          "waiting": null,
+          "source": "vitro-frames",
+          "webrtc": null,
+          "others": [],
+          "gaps_source": "vitro-frames (gaps over 500 ms)",
+          "callback_gaps": null,
+          "span_ms": 30000,
+          "stalls_at": [],
+          "transport": "hls",
+          "errors": [],
+          "freezes": null
+         }
+        ],
+        "fetches": null,
+        "view": "heavy-hls",
+        "media": {
+         "codecs": [
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder"
+         ],
+         "flushes": 0,
+         "eos": 0
+        },
+        "error": null
+       },
+       {
+        "first_frame_ms": null,
+        "shown_pct": null,
+        "max_gap_ms": null,
+        "stall_total_ms": null,
+        "streams": 0,
+        "path": "hls",
+        "view": "heavy-hls",
+        "media": {
+         "codecs": [
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder"
+         ],
+         "flushes": 0,
+         "eos": 0
+        },
+        "error": null
+       },
+       {
+        "first_frame_ms": null,
+        "shown_pct": null,
+        "max_gap_ms": null,
+        "stall_total_ms": null,
+        "streams": 0,
+        "path": "hls",
+        "view": "heavy-hls",
+        "media": {
+         "codecs": [
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder"
+         ],
+         "flushes": 0,
+         "eos": 0
+        },
+        "error": null
+       }
+      ],
+      "levels": [
+       "fluid",
+       "slow",
+       "slow"
+      ],
+      "level": "slow"
+     },
+     "dialog_runs": [
+      {
+       "timed_out": true
+      },
+      {
+       "timed_out": true
+      },
+      {
+       "timed_out": true
+      }
+     ],
+     "dialog_levels": [
+      "slow",
+      "slow",
+      "slow"
+     ],
+     "dialog_level": "slow",
+     "dialog_settled_ms": null,
+     "dialog_open_ms": null,
+     "dialog_close_ms": null,
+     "dialog_errors": [],
+     "dialog_settles_away": [],
+     "updates_levels": [
+      "slow",
+      "slow",
+      "slow"
+     ],
+     "updates_level": "slow",
+     "swipes_during_updates": [
+      null,
+      null,
+      null
+     ],
+     "paint_to_screen_ms": null,
+     "positions": [
+      4,
+      3,
+      2
+     ],
+     "by_position": {
+      "4": [
+       {
+        "scroll_fps": null,
+        "scroll_p95_ms": null,
+        "scroll_level": "slow",
+        "latency_p95_ms": null,
+        "updates_level": "slow",
+        "inp_ms": 300100,
+        "load_ms": 391,
+        "dialog_settled_ms": null,
+        "dialog_level": "slow"
+       }
+      ],
+      "3": [
+       {
+        "scroll_fps": null,
+        "scroll_p95_ms": null,
+        "scroll_level": "slow",
+        "latency_p95_ms": null,
+        "updates_level": "slow",
+        "inp_ms": 300100,
+        "load_ms": 351,
+        "dialog_settled_ms": null,
+        "dialog_level": "slow"
+       }
+      ],
+      "2": [
+       {
+        "scroll_fps": null,
+        "scroll_p95_ms": null,
+        "scroll_level": "slow",
+        "latency_p95_ms": null,
+        "updates_level": "slow",
+        "inp_ms": 300100,
+        "load_ms": 299,
+        "dialog_settled_ms": null,
+        "dialog_level": "slow"
+       }
+      ]
+     },
+     "fcp_ms": null,
+     "clock_rtt_ms": [],
+     "arrivals": [],
+     "nodes": [],
+     "cards": [],
+     "viewport": [
+      [
+       null,
+       null
+      ]
+     ]
+    }
+   },
+   "errors": [],
+   "per_run": [
+    {
+     "run": 1,
+     "ttid_ms": 1311,
+     "launch": "relaunched-by-system",
+     "own_page_state": "reference",
+     "own_page_loads": 0,
+     "engine_uri": "vitro",
+     "engine_ready_ms": 775,
+     "restart_to": "usable",
+     "camera_fallback": {
+      "typical": {
+       "path": "hls",
+       "transports": [
+        "hls"
+       ],
+       "fallbacks": [
+        null
+       ],
+       "first_frame_ms": 2508.2,
+       "shown_pct": 100,
+       "max_gap_ms": 158.1,
+       "stall_total_ms": 0,
+       "uncovered_ms": 0.0,
+       "streams": 1,
+       "expected": 1,
+       "window_ms": 30000,
+       "detail": [
+        {
+         "w": null,
+         "h": null,
+         "first_frame_ms": 2508.2,
+         "shown_pct": 100,
+         "max_gap_ms": 158.1,
+         "stall_total_ms": 0,
+         "stall_presented": null,
+         "frames": 450,
+         "decoded": null,
+         "dropped": null,
+         "waiting": null,
+         "source": "vitro-frames",
+         "webrtc": null,
+         "others": [],
+         "gaps_source": "vitro-frames (gaps over 500 ms)",
+         "callback_gaps": null,
+         "span_ms": 30000,
+         "stalls_at": [],
+         "transport": "hls",
+         "errors": [],
+         "freezes": null
+        }
+       ],
+       "fetches": null,
+       "view": "typical-hls",
+       "media": {
+        "codecs": [
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder"
+        ],
+        "flushes": 0,
+        "eos": 0
+       },
+       "error": null
+      },
+      "heavy": {
+       "path": "hls",
+       "transports": [
+        "hls",
+        "hls",
+        "hls",
+        "hls"
+       ],
+       "fallbacks": [
+        null,
+        null,
+        null,
+        null
+       ],
+       "first_frame_ms": 2716.5,
+       "shown_pct": 100,
+       "max_gap_ms": 215.5,
+       "stall_total_ms": 0,
+       "uncovered_ms": 0.0,
+       "streams": 4,
+       "expected": 4,
+       "window_ms": 30000,
+       "detail": [
+        {
+         "w": null,
+         "h": null,
+         "first_frame_ms": 2529.3,
+         "shown_pct": 100,
+         "max_gap_ms": 190.6,
+         "stall_total_ms": 0,
+         "stall_presented": null,
+         "frames": 450,
+         "decoded": null,
+         "dropped": null,
+         "waiting": null,
+         "source": "vitro-frames",
+         "webrtc": null,
+         "others": [],
+         "gaps_source": "vitro-frames (gaps over 500 ms)",
+         "callback_gaps": null,
+         "span_ms": 30000,
+         "stalls_at": [],
+         "transport": "hls",
+         "errors": [],
+         "freezes": null
+        },
+        {
+         "w": null,
+         "h": null,
+         "first_frame_ms": 2640.5,
+         "shown_pct": 100,
+         "max_gap_ms": 186.9,
+         "stall_total_ms": 0,
+         "stall_presented": null,
+         "frames": 450,
+         "decoded": null,
+         "dropped": null,
+         "waiting": null,
+         "source": "vitro-frames",
+         "webrtc": null,
+         "others": [],
+         "gaps_source": "vitro-frames (gaps over 500 ms)",
+         "callback_gaps": null,
+         "span_ms": 30000,
+         "stalls_at": [],
+         "transport": "hls",
+         "errors": [],
+         "freezes": null
+        },
+        {
+         "w": null,
+         "h": null,
+         "first_frame_ms": 2715,
+         "shown_pct": 100,
+         "max_gap_ms": 215.5,
+         "stall_total_ms": 0,
+         "stall_presented": null,
+         "frames": 450,
+         "decoded": null,
+         "dropped": null,
+         "waiting": null,
+         "source": "vitro-frames",
+         "webrtc": null,
+         "others": [],
+         "gaps_source": "vitro-frames (gaps over 500 ms)",
+         "callback_gaps": null,
+         "span_ms": 30000,
+         "stalls_at": [],
+         "transport": "hls",
+         "errors": [],
+         "freezes": null
+        },
+        {
+         "w": null,
+         "h": null,
+         "first_frame_ms": 2716.5,
+         "shown_pct": 100,
+         "max_gap_ms": 209.4,
+         "stall_total_ms": 0,
+         "stall_presented": null,
+         "frames": 451,
+         "decoded": null,
+         "dropped": null,
+         "waiting": null,
+         "source": "vitro-frames",
+         "webrtc": null,
+         "others": [],
+         "gaps_source": "vitro-frames (gaps over 500 ms)",
+         "callback_gaps": null,
+         "span_ms": 30000,
+         "stalls_at": [],
+         "transport": "hls",
+         "errors": [],
+         "freezes": null
+        }
+       ],
+       "fetches": null,
+       "view": "heavy-hls",
+       "media": {
+        "codecs": [
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder"
+        ],
+        "flushes": 0,
+        "eos": 0
+       },
+       "error": null
+      }
+     },
+     "bad_page_lines": 0,
+     "lost_scroll_steps": 0,
+     "timed_out": [
+      "heavy"
+     ],
+     "cpu_khz": [
+      [
+       "light",
+       1798605384.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "light",
+       1798605389.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "light",
+       1798605394.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "light",
+       1798605399.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "light",
+       1798605404.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "light",
+       1798605410.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-nocam",
+       1798605425.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-nocam",
+       1798605430.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-nocam",
+       1798605435.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-nocam",
+       1798605440.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-nocam",
+       1798605445.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-nocam",
+       1798605450.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798605465.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798605470.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798605476.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798605481.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798605486.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798605491.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798605496.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798605501.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798605506.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605521.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605527.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605532.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605537.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605542.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605547.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605552.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605557.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605562.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605568.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605573.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605578.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605583.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605588.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605593.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605598.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605603.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605609.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605614.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605619.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605624.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605629.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605634.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605639.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605644.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605650.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605655.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605660.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605665.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605670.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605675.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605680.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605685.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605691.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605696.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605701.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605706.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605711.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605716.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605721.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605726.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605732.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605737.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605742.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605747.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605752.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605757.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605762.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605767.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605773.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605778.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605783.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605788.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605793.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605798.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605803.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605808.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605813.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798605819.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-hls",
+       1798605839.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-hls",
+       1798605844.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-hls",
+       1798605849.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-hls",
+       1798605854.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-hls",
+       1798605859.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-hls",
+       1798605864.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798605879.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798605885.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798605890.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798605895.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798605900.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798605905.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798605910.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ]
+     ],
+     "cpu_max_khz": {
+      "0": 1800000,
+      "1": 1800000,
+      "2": 1800000,
+      "3": 1800000
+     },
+     "cpu_clock_s": 5.0,
+     "start_ms": 4248,
+     "start_error": null,
+     "tiers": {
+      "light": {
+       "tier": "light",
+       "css": [
+        720,
+        1280
+       ],
+       "dpr": 1.5,
+       "protocol": 1,
+       "clarity": 1,
+       "load_ms": 254,
+       "first_screen_cards": 20,
+       "usable_ms": 254,
+       "blocking_ms": 0,
+       "long_frames": 0,
+       "drawn_ms": 189,
+       "busy_ms": [
+        53
+       ],
+       "updates_all": {
+        "n": 99,
+        "median_ms": 16.67,
+        "p95_ms": 16.67,
+        "p95_raw_ms": 16.67,
+        "max_ms": 16.67,
+        "fps": 60,
+        "jank_pct": 0,
+        "frozen_pct": 0
+       },
+       "updates": {
+        "n": 19,
+        "median_ms": 16.7,
+        "p95_ms": 16.67,
+        "p95_raw_ms": 16.7,
+        "max_ms": 16.7,
+        "fps": 59.97,
+        "jank_pct": 0.0,
+        "frozen_pct": 0.0
+       },
+       "latency": {
+        "n": 21,
+        "median_ms": 165.4,
+        "p95_ms": 282.1,
+        "max_ms": 298.8,
+        "skipped": 1,
+        "numbers": {
+         "n": 19,
+         "p95_ms": 298.8
+        },
+        "switches": {
+         "n": 2,
+         "p95_ms": 82.1
+        },
+        "unshown_floor_ms": 250.1
+       },
+       "arrivals": {
+        "sent": 22,
+        "arrived": 22,
+        "wait_p95_ms": 17.1,
+        "wait_max_ms": 20.4,
+        "clock_rtt_ms": 4.1
+       },
+       "updates_run": {
+        "latency_n": 21,
+        "latency_median_ms": 165.4,
+        "latency_p95_ms": 282.1,
+        "numbers_n": 19,
+        "numbers_p95_ms": 298.8,
+        "switches_n": 2,
+        "switches_p95_ms": 82.1,
+        "frames": {
+         "p95_ms": 16.67,
+         "jank_pct": 0.0,
+         "frozen_pct": 0.0,
+         "fps": 59.97,
+         "n": 19
+        },
+        "sent": 22,
+        "arrived": 22
+       },
+       "state_ticks": 20,
+       "camera_run": null,
+       "dialog_run": {
+        "n": 3,
+        "failed": 0,
+        "settled_ms": 390.9063739999983,
+        "frames": {
+         "p95_ms": 100.0,
+         "jank_pct": 100.0,
+         "frozen_pct": 0.0,
+         "fps": 16.55,
+         "n": 16
+        },
+        "open_ms": 53.1,
+        "close_ms": 357.8,
+        "longest_frame_ms": 100,
+        "dropped": 42,
+        "modes": [
+         "bottom-sheet"
+        ],
+        "reduced_motion": false,
+        "errors": [],
+        "dialogs": [
+         {
+          "entity": "light.clarity_2",
+          "kind": "light",
+          "open_ms": 40.9,
+          "shown_ms": 390.9,
+          "graph_ms": null,
+          "settled_ms": 390.9063739999983,
+          "close_ms": 339.6,
+          "dropped": 15,
+          "longest_frame_ms": 66.7,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         },
+         {
+          "entity": "climate.clarity_0",
+          "kind": "climate",
+          "open_ms": 53.1,
+          "shown_ms": 369.8,
+          "graph_ms": null,
+          "settled_ms": 369.77461900000344,
+          "close_ms": 340.1,
+          "dropped": 14,
+          "longest_frame_ms": 100,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         },
+         {
+          "entity": "sensor.clarity_10",
+          "kind": "sensor",
+          "open_ms": 37.8,
+          "shown_ms": 337.8,
+          "graph_ms": 387.8,
+          "settled_ms": 387.84243500000593,
+          "close_ms": 357.8,
+          "dropped": 13,
+          "longest_frame_ms": 66.7,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         }
+        ]
+       },
+       "dialog_settle": {
+        "ms": 0,
+        "clean": true,
+        "closed": 0,
+        "pending": [],
+        "open": false,
+        "history": false
+       },
+       "inp_ms": 64,
+       "input_method": "vitro-frame",
+       "fcp_ms": null,
+       "nodes": 482,
+       "cards": 20,
+       "scroll": null,
+       "scroll_error": "no swipes",
+       "position": 1
+      },
+      "typical-nocam": {
+       "tier": "typical-nocam",
+       "css": [
+        720,
+        1280
+       ],
+       "dpr": 1.5,
+       "protocol": 1,
+       "clarity": 1,
+       "load_ms": 276,
+       "first_screen_cards": 20,
+       "usable_ms": 885,
+       "blocking_ms": 99.99,
+       "long_frames": 5,
+       "drawn_ms": 227,
+       "busy_ms": [
+        113,
+        4
+       ],
+       "updates_all": {
+        "n": 99,
+        "median_ms": 16.67,
+        "p95_ms": 16.67,
+        "p95_raw_ms": 16.67,
+        "max_ms": 16.67,
+        "fps": 60,
+        "jank_pct": 0,
+        "frozen_pct": 0
+       },
+       "updates": {
+        "n": 20,
+        "median_ms": 16.7,
+        "p95_ms": 16.67,
+        "p95_raw_ms": 16.7,
+        "max_ms": 16.7,
+        "fps": 59.95,
+        "jank_pct": 0.0,
+        "frozen_pct": 0.0
+       },
+       "latency": {
+        "n": 20,
+        "median_ms": 108.7,
+        "p95_ms": 308.6,
+        "max_ms": 308.6,
+        "skipped": 2,
+        "numbers": {
+         "n": 18,
+         "p95_ms": 308.6
+        },
+        "switches": {
+         "n": 2,
+         "p95_ms": 75.3
+        },
+        "unshown_floor_ms": 250.1
+       },
+       "arrivals": {
+        "sent": 22,
+        "arrived": 22,
+        "wait_p95_ms": 17.2,
+        "wait_max_ms": 17.4,
+        "clock_rtt_ms": 5.1
+       },
+       "updates_run": {
+        "latency_n": 20,
+        "latency_median_ms": 108.7,
+        "latency_p95_ms": 308.6,
+        "numbers_n": 18,
+        "numbers_p95_ms": 308.6,
+        "switches_n": 2,
+        "switches_p95_ms": 75.3,
+        "frames": {
+         "p95_ms": 16.67,
+         "jank_pct": 0.0,
+         "frozen_pct": 0.0,
+         "fps": 59.95,
+         "n": 20
+        },
+        "sent": 22,
+        "arrived": 22
+       },
+       "state_ticks": 20,
+       "camera_run": null,
+       "dialog_run": {
+        "n": 3,
+        "failed": 0,
+        "settled_ms": 421.1725699999952,
+        "frames": {
+         "p95_ms": 116.67,
+         "jank_pct": 100.0,
+         "frozen_pct": 0.0,
+         "fps": 14.75,
+         "n": 15
+        },
+        "open_ms": 42.6,
+        "close_ms": 356.6,
+        "longest_frame_ms": 116.7,
+        "dropped": 46,
+        "modes": [
+         "bottom-sheet"
+        ],
+        "reduced_motion": false,
+        "errors": [],
+        "dialogs": [
+         {
+          "entity": "light.clarity_2",
+          "kind": "light",
+          "open_ms": 42.6,
+          "shown_ms": 375.9,
+          "graph_ms": null,
+          "settled_ms": 375.902860999995,
+          "close_ms": 356.6,
+          "dropped": 15,
+          "longest_frame_ms": 83.3,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         },
+         {
+          "entity": "climate.clarity_0",
+          "kind": "climate",
+          "open_ms": 35.4,
+          "shown_ms": 402.1,
+          "graph_ms": null,
+          "settled_ms": 402.05349299999943,
+          "close_ms": 339.9,
+          "dropped": 17,
+          "longest_frame_ms": 116.7,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         },
+         {
+          "entity": "sensor.clarity_10",
+          "kind": "sensor",
+          "open_ms": 37.8,
+          "shown_ms": 354.5,
+          "graph_ms": 421.2,
+          "settled_ms": 421.1725699999952,
+          "close_ms": 306.3,
+          "dropped": 14,
+          "longest_frame_ms": 66.7,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         }
+        ]
+       },
+       "dialog_settle": {
+        "ms": 0,
+        "clean": true,
+        "closed": 0,
+        "pending": [],
+        "open": false,
+        "history": false
+       },
+       "inp_ms": 48,
+       "input_method": "vitro-frame",
+       "fcp_ms": null,
+       "nodes": 1074,
+       "cards": 50,
+       "scroll": null,
+       "scroll_error": "no swipes",
+       "position": 2
+      },
+      "typical": {
+       "tier": "typical",
+       "css": [
+        720,
+        1280
+       ],
+       "dpr": 1.5,
+       "protocol": 1,
+       "clarity": 1,
+       "load_ms": 251,
+       "first_screen_cards": 20,
+       "usable_ms": 2956,
+       "blocking_ms": 716.44,
+       "long_frames": 24,
+       "drawn_ms": 219,
+       "busy_ms": [
+        198,
+        128,
+        163,
+        24
+       ],
+       "updates_all": {
+        "n": 88,
+        "median_ms": 16.67,
+        "p95_ms": 33.33,
+        "p95_raw_ms": 33.34,
+        "max_ms": 66.67,
+        "fps": 53.33,
+        "jank_pct": 6.82,
+        "frozen_pct": 0
+       },
+       "updates": {
+        "n": 25,
+        "median_ms": 16.7,
+        "p95_ms": 50.0,
+        "p95_raw_ms": 50.0,
+        "max_ms": 66.7,
+        "fps": 42.84,
+        "jank_pct": 20.0,
+        "frozen_pct": 0.0
+       },
+       "latency": {
+        "n": 21,
+        "median_ms": 101.5,
+        "p95_ms": 134.9,
+        "max_ms": 168.2,
+        "skipped": 1,
+        "numbers": {
+         "n": 19,
+         "p95_ms": 168.2
+        },
+        "switches": {
+         "n": 2,
+         "p95_ms": 134.9
+        },
+        "unshown_floor_ms": 250.1
+       },
+       "arrivals": {
+        "sent": 22,
+        "arrived": 22,
+        "wait_p95_ms": 78.0,
+        "wait_max_ms": 85.0,
+        "clock_rtt_ms": 4.5
+       },
+       "updates_run": {
+        "latency_n": 21,
+        "latency_median_ms": 101.5,
+        "latency_p95_ms": 134.9,
+        "numbers_n": 19,
+        "numbers_p95_ms": 168.2,
+        "switches_n": 2,
+        "switches_p95_ms": 134.9,
+        "frames": {
+         "p95_ms": 50.0,
+         "jank_pct": 20.0,
+         "frozen_pct": 0.0,
+         "fps": 42.84,
+         "n": 25
+        },
+        "sent": 22,
+        "arrived": 22
+       },
+       "state_ticks": 20,
+       "camera_run": {
+        "path": "web_rtc",
+        "transports": [
+         "web_rtc"
+        ],
+        "fallbacks": [
+         null
+        ],
+        "first_frame_ms": 646.9,
+        "shown_pct": 86.4,
+        "max_gap_ms": 200.1,
+        "stall_total_ms": 0,
+        "uncovered_ms": 0.0,
+        "streams": 1,
+        "expected": 1,
+        "window_ms": 30000,
+        "detail": [
+         {
+          "w": null,
+          "h": null,
+          "first_frame_ms": 646.9,
+          "shown_pct": 86.4,
+          "max_gap_ms": 200.1,
+          "stall_total_ms": 0,
+          "stall_presented": null,
+          "frames": 389,
+          "decoded": null,
+          "dropped": null,
+          "waiting": null,
+          "source": "vitro-frames",
+          "webrtc": null,
+          "others": [],
+          "gaps_source": "vitro-frames (freeze rule)",
+          "callback_gaps": null,
+          "span_ms": 30000,
+          "stalls_at": [],
+          "transport": "web_rtc",
+          "errors": [],
+          "freezes": 0
+         }
+        ],
+        "fetches": null,
+        "media": {
+         "codecs": [
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder"
+         ],
+         "flushes": 0,
+         "eos": 0
+        }
+       },
+       "dialog_run": {
+        "n": 3,
+        "failed": 0,
+        "settled_ms": 503.1896799999813,
+        "frames": {
+         "p95_ms": 150.0,
+         "jank_pct": 100.0,
+         "frozen_pct": 0.0,
+         "fps": 10.15,
+         "n": 11
+        },
+        "open_ms": 49,
+        "close_ms": 456,
+        "longest_frame_ms": 150,
+        "dropped": 54,
+        "modes": [
+         "bottom-sheet"
+        ],
+        "reduced_motion": false,
+        "errors": [],
+        "dialogs": [
+         {
+          "entity": "light.clarity_2",
+          "kind": "light",
+          "open_ms": 33,
+          "shown_ms": 416.4,
+          "graph_ms": null,
+          "settled_ms": 416.35115700002643,
+          "close_ms": 324.9,
+          "dropped": 19,
+          "longest_frame_ms": 116.7,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         },
+         {
+          "entity": "climate.clarity_0",
+          "kind": "climate",
+          "open_ms": 49,
+          "shown_ms": 382.3,
+          "graph_ms": null,
+          "settled_ms": 382.29725800000597,
+          "close_ms": 358.4,
+          "dropped": 17,
+          "longest_frame_ms": 150,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         },
+         {
+          "entity": "sensor.clarity_10",
+          "kind": "sensor",
+          "open_ms": 36.5,
+          "shown_ms": 403.2,
+          "graph_ms": 503.2,
+          "settled_ms": 503.1896799999813,
+          "close_ms": 456,
+          "dropped": 18,
+          "longest_frame_ms": 116.7,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         }
+        ]
+       },
+       "dialog_settle": {
+        "ms": 113,
+        "clean": true,
+        "closed": 0,
+        "pending": [],
+        "open": false,
+        "history": false
+       },
+       "inp_ms": 136,
+       "input_method": "vitro-frame",
+       "fcp_ms": null,
+       "nodes": 1412,
+       "cards": 50,
+       "scroll": null,
+       "scroll_error": "no swipes",
+       "position": 3
+      },
+      "heavy": {
+       "tier": "heavy",
+       "css": null,
+       "dpr": null,
+       "protocol": 1,
+       "clarity": 1,
+       "load_ms": 391,
+       "first_screen_cards": 19,
+       "usable_ms": null,
+       "blocking_ms": 300100,
+       "long_frames": null,
+       "drawn_ms": 342,
+       "updates_all": null,
+       "updates": null,
+       "latency": null,
+       "arrivals": null,
+       "updates_run": {
+        "timed_out": true
+       },
+       "updates_error": null,
+       "state_ticks": 0,
+       "camera_run": {
+        "timed_out": true,
+        "first_frame_ms": null,
+        "shown_pct": null,
+        "max_gap_ms": null,
+        "stall_total_ms": null,
+        "streams": 0,
+        "detail": [],
+        "media": {
+         "codecs": [
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder"
+         ],
+         "flushes": 0,
+         "eos": 0
+        }
+       },
+       "dialog_run": {
+        "timed_out": true
+       },
+       "dialog_settle": null,
+       "inp_ms": 300100,
+       "input_method": null,
+       "fcp_ms": null,
+       "nodes": null,
+       "cards": null,
+       "scroll": {
+        "timed_out": true,
+        "p95_ms": null,
+        "jank_pct": null,
+        "frozen_pct": null,
+        "fps": null,
+        "n": 0
+       },
+       "scroll_error": null,
+       "timed_out_s": 300.1,
+       "timed_out_tasks": [
+        "tap",
+        "blocking",
+        "scroll",
+        "updates",
+        "dialog",
+        "camera"
+       ],
+       "scroll_source": "timed out",
+       "dialog_error": null,
+       "timed_out_after": "usable",
+       "position": 4
+      }
+     },
+     "order": [
+      "light",
+      "typical-nocam",
+      "typical",
+      "heavy"
+     ],
+     "warmup": null,
+     "between": [
+      "moving",
+      "moving",
+      "moving",
+      "moving",
+      "moving",
+      "moving"
+     ],
+     "error": null
+    },
+    {
+     "run": 2,
+     "ttid_ms": 1223,
+     "launch": "relaunched-by-system",
+     "own_page_state": "reference",
+     "own_page_loads": 0,
+     "engine_uri": "vitro",
+     "engine_ready_ms": 714,
+     "restart_to": "usable",
+     "camera_fallback": {
+      "typical": {
+       "path": "hls",
+       "transports": [
+        "hls"
+       ],
+       "fallbacks": [
+        null
+       ],
+       "first_frame_ms": 2517.6,
+       "shown_pct": 100,
+       "max_gap_ms": 161,
+       "stall_total_ms": 0,
+       "uncovered_ms": 0.0,
+       "streams": 1,
+       "expected": 1,
+       "window_ms": 30000,
+       "detail": [
+        {
+         "w": null,
+         "h": null,
+         "first_frame_ms": 2517.6,
+         "shown_pct": 100,
+         "max_gap_ms": 161,
+         "stall_total_ms": 0,
+         "stall_presented": null,
+         "frames": 450,
+         "decoded": null,
+         "dropped": null,
+         "waiting": null,
+         "source": "vitro-frames",
+         "webrtc": null,
+         "others": [],
+         "gaps_source": "vitro-frames (gaps over 500 ms)",
+         "callback_gaps": null,
+         "span_ms": 30000,
+         "stalls_at": [],
+         "transport": "hls",
+         "errors": [],
+         "freezes": null
+        }
+       ],
+       "fetches": null,
+       "view": "typical-hls",
+       "media": {
+        "codecs": [
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder"
+        ],
+        "flushes": 0,
+        "eos": 0
+       },
+       "error": null
+      },
+      "heavy": {
+       "first_frame_ms": null,
+       "shown_pct": null,
+       "max_gap_ms": null,
+       "stall_total_ms": null,
+       "streams": 0,
+       "path": "hls",
+       "view": "heavy-hls",
+       "media": {
+        "codecs": [
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder"
+        ],
+        "flushes": 0,
+        "eos": 0
+       },
+       "error": null
+      }
+     },
+     "bad_page_lines": 0,
+     "lost_scroll_steps": 0,
+     "timed_out": [
+      "heavy",
+      "heavy-hls"
+     ],
+     "cpu_khz": [
+      [
+       "typical-nocam",
+       1798605998.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-nocam",
+       1798606003.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-nocam",
+       1798606009.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-nocam",
+       1798606014.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-nocam",
+       1798606019.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-nocam",
+       1798606024.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798606039.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798606044.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798606049.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798606054.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798606059.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798606065.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798606070.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798606075.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798606080.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606095.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606100.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606106.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606111.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606116.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606121.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606126.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606131.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606136.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606141.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606147.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606152.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606157.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606162.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606167.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606172.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606177.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606182.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606187.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606193.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606198.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606203.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606208.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606213.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606218.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606223.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606228.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606234.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606239.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606244.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606249.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606254.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606259.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606264.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606269.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606275.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606280.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606285.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606290.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606295.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606300.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606305.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606310.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606315.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606321.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606326.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606331.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606336.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606341.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606346.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606351.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606356.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606362.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606367.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606372.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606377.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606382.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606387.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606392.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "light",
+       1798606407.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "light",
+       1798606412.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "light",
+       1798606418.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "light",
+       1798606423.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "light",
+       1798606428.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "light",
+       1798606433.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-hls",
+       1798606453.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-hls",
+       1798606458.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-hls",
+       1798606463.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-hls",
+       1798606468.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-hls",
+       1798606473.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-hls",
+       1798606479.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606494.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606499.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606504.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606509.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606514.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606519.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606524.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606530.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606535.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606540.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606545.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606550.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606555.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606560.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606565.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606571.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606576.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606581.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606586.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606591.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606596.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606601.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606606.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606612.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606617.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606622.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606627.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606632.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606637.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606642.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606647.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606653.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606658.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606663.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606668.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606673.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606678.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606683.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606688.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606693.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606699.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606704.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606709.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606714.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606719.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606724.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606729.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606734.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606740.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606745.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606750.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606755.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606760.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606765.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606770.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606776.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606781.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606786.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798606791.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ]
+     ],
+     "cpu_max_khz": {
+      "0": 1800000,
+      "1": 1800000,
+      "2": 1800000,
+      "3": 1800000
+     },
+     "cpu_clock_s": 5.0,
+     "start_ms": 4088,
+     "start_error": null,
+     "tiers": {
+      "typical-nocam": {
+       "tier": "typical-nocam",
+       "css": [
+        720,
+        1280
+       ],
+       "dpr": 1.5,
+       "protocol": 1,
+       "clarity": 1,
+       "load_ms": 262,
+       "first_screen_cards": 20,
+       "usable_ms": 756,
+       "blocking_ms": 116.66,
+       "long_frames": 4,
+       "drawn_ms": 213,
+       "busy_ms": [
+        131,
+        4
+       ],
+       "updates_all": {
+        "n": 99,
+        "median_ms": 16.67,
+        "p95_ms": 16.67,
+        "p95_raw_ms": 16.67,
+        "max_ms": 16.67,
+        "fps": 60,
+        "jank_pct": 0,
+        "frozen_pct": 0
+       },
+       "updates": {
+        "n": 30,
+        "median_ms": 16.7,
+        "p95_ms": 16.67,
+        "p95_raw_ms": 16.7,
+        "max_ms": 16.7,
+        "fps": 59.95,
+        "jank_pct": 0.0,
+        "frozen_pct": 0.0
+       },
+       "latency": {
+        "n": 20,
+        "median_ms": 117.9,
+        "p95_ms": 284.6,
+        "max_ms": 317.9,
+        "skipped": 2,
+        "numbers": {
+         "n": 18,
+         "p95_ms": 317.9
+        },
+        "switches": {
+         "n": 2,
+         "p95_ms": 84.6
+        },
+        "unshown_floor_ms": 250.1
+       },
+       "arrivals": {
+        "sent": 22,
+        "arrived": 21,
+        "wait_p95_ms": 31.6,
+        "wait_max_ms": 33.3,
+        "clock_rtt_ms": 6.8
+       },
+       "updates_run": {
+        "latency_n": 20,
+        "latency_median_ms": 117.9,
+        "latency_p95_ms": 284.6,
+        "numbers_n": 18,
+        "numbers_p95_ms": 317.9,
+        "switches_n": 2,
+        "switches_p95_ms": 84.6,
+        "frames": {
+         "p95_ms": 16.67,
+         "jank_pct": 0.0,
+         "frozen_pct": 0.0,
+         "fps": 59.95,
+         "n": 30
+        },
+        "sent": 22,
+        "arrived": 21
+       },
+       "state_ticks": 20,
+       "camera_run": null,
+       "dialog_run": {
+        "n": 3,
+        "failed": 0,
+        "settled_ms": 404.6027600000016,
+        "frames": {
+         "p95_ms": 100.0,
+         "jank_pct": 100.0,
+         "frozen_pct": 0.0,
+         "fps": 15.0,
+         "n": 14
+        },
+        "open_ms": 37.5,
+        "close_ms": 356.2,
+        "longest_frame_ms": 100,
+        "dropped": 42,
+        "modes": [
+         "bottom-sheet"
+        ],
+        "reduced_motion": false,
+        "errors": [],
+        "dialogs": [
+         {
+          "entity": "light.clarity_2",
+          "kind": "light",
+          "open_ms": 33.4,
+          "shown_ms": 350,
+          "graph_ms": null,
+          "settled_ms": 350.0227989999985,
+          "close_ms": 356.2,
+          "dropped": 14,
+          "longest_frame_ms": 66.7,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         },
+         {
+          "entity": "climate.clarity_0",
+          "kind": "climate",
+          "open_ms": 37.5,
+          "shown_ms": 337.5,
+          "graph_ms": null,
+          "settled_ms": 337.45101300000533,
+          "close_ms": 339.7,
+          "dropped": 14,
+          "longest_frame_ms": 100,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         },
+         {
+          "entity": "sensor.clarity_10",
+          "kind": "sensor",
+          "open_ms": 21.3,
+          "shown_ms": 337.9,
+          "graph_ms": 404.6,
+          "settled_ms": 404.6027600000016,
+          "close_ms": 305.7,
+          "dropped": 14,
+          "longest_frame_ms": 83.3,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         }
+        ]
+       },
+       "dialog_settle": {
+        "ms": 0,
+        "clean": true,
+        "closed": 0,
+        "pending": [],
+        "open": false,
+        "history": false
+       },
+       "inp_ms": 64,
+       "input_method": "vitro-frame",
+       "fcp_ms": null,
+       "nodes": 859,
+       "cards": 50,
+       "scroll": null,
+       "scroll_error": "no swipes",
+       "position": 1
+      },
+      "typical": {
+       "tier": "typical",
+       "css": [
+        720,
+        1280
+       ],
+       "dpr": 1.5,
+       "protocol": 1,
+       "clarity": 1,
+       "load_ms": 229,
+       "first_screen_cards": 20,
+       "usable_ms": 2894,
+       "blocking_ms": 616.69,
+       "long_frames": 27,
+       "drawn_ms": 180,
+       "busy_ms": [
+        149,
+        126,
+        160,
+        23
+       ],
+       "updates_all": {
+        "n": 83,
+        "median_ms": 16.67,
+        "p95_ms": 50,
+        "p95_raw_ms": 50,
+        "max_ms": 50,
+        "fps": 50.3,
+        "jank_pct": 13.25,
+        "frozen_pct": 0
+       },
+       "updates": {
+        "n": 23,
+        "median_ms": 16.7,
+        "p95_ms": 50.0,
+        "p95_raw_ms": 50.0,
+        "max_ms": 50.0,
+        "fps": 38.35,
+        "jank_pct": 34.78,
+        "frozen_pct": 0.0
+       },
+       "latency": {
+        "n": 21,
+        "median_ms": 115.7,
+        "p95_ms": 132.4,
+        "max_ms": 149.0,
+        "skipped": 1,
+        "numbers": {
+         "n": 19,
+         "p95_ms": 149.0
+        },
+        "switches": {
+         "n": 2,
+         "p95_ms": 32.4
+        },
+        "unshown_floor_ms": 250.1
+       },
+       "arrivals": {
+        "sent": 22,
+        "arrived": 22,
+        "wait_p95_ms": 66.8,
+        "wait_max_ms": 77.2,
+        "clock_rtt_ms": 8.2
+       },
+       "updates_run": {
+        "latency_n": 21,
+        "latency_median_ms": 115.7,
+        "latency_p95_ms": 132.4,
+        "numbers_n": 19,
+        "numbers_p95_ms": 149.0,
+        "switches_n": 2,
+        "switches_p95_ms": 32.4,
+        "frames": {
+         "p95_ms": 50.0,
+         "jank_pct": 34.78,
+         "frozen_pct": 0.0,
+         "fps": 38.35,
+         "n": 23
+        },
+        "sent": 22,
+        "arrived": 22
+       },
+       "state_ticks": 20,
+       "camera_run": {
+        "path": "web_rtc",
+        "transports": [
+         "web_rtc"
+        ],
+        "fallbacks": [
+         null
+        ],
+        "first_frame_ms": 658.7,
+        "shown_pct": 84.9,
+        "max_gap_ms": 201.3,
+        "stall_total_ms": 0,
+        "uncovered_ms": 0.0,
+        "streams": 1,
+        "expected": 1,
+        "window_ms": 30000,
+        "detail": [
+         {
+          "w": null,
+          "h": null,
+          "first_frame_ms": 658.7,
+          "shown_pct": 84.9,
+          "max_gap_ms": 201.3,
+          "stall_total_ms": 0,
+          "stall_presented": null,
+          "frames": 382,
+          "decoded": null,
+          "dropped": null,
+          "waiting": null,
+          "source": "vitro-frames",
+          "webrtc": null,
+          "others": [],
+          "gaps_source": "vitro-frames (freeze rule)",
+          "callback_gaps": null,
+          "span_ms": 30000,
+          "stalls_at": [],
+          "transport": "web_rtc",
+          "errors": [],
+          "freezes": 0
+         }
+        ],
+        "fetches": null,
+        "media": {
+         "codecs": [
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder"
+         ],
+         "flushes": 0,
+         "eos": 0
+        }
+       },
+       "dialog_run": {
+        "n": 3,
+        "failed": 0,
+        "settled_ms": 513.0279940000037,
+        "frames": {
+         "p95_ms": 166.67,
+         "jank_pct": 100.0,
+         "frozen_pct": 0.0,
+         "fps": 10.31,
+         "n": 11
+        },
+        "open_ms": 46.4,
+        "close_ms": 455.4,
+        "longest_frame_ms": 166.7,
+        "dropped": 53,
+        "modes": [
+         "bottom-sheet"
+        ],
+        "reduced_motion": false,
+        "errors": [],
+        "dialogs": [
+         {
+          "entity": "light.clarity_2",
+          "kind": "light",
+          "open_ms": 39.3,
+          "shown_ms": 422.6,
+          "graph_ms": null,
+          "settled_ms": 422.5994110000029,
+          "close_ms": 327.8,
+          "dropped": 19,
+          "longest_frame_ms": 133.3,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         },
+         {
+          "entity": "climate.clarity_0",
+          "kind": "climate",
+          "open_ms": 34.6,
+          "shown_ms": 351.3,
+          "graph_ms": null,
+          "settled_ms": 351.2821660000045,
+          "close_ms": 383.3,
+          "dropped": 16,
+          "longest_frame_ms": 166.7,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         },
+         {
+          "entity": "sensor.clarity_10",
+          "kind": "sensor",
+          "open_ms": 46.4,
+          "shown_ms": 413,
+          "graph_ms": 513,
+          "settled_ms": 513.0279940000037,
+          "close_ms": 455.4,
+          "dropped": 18,
+          "longest_frame_ms": 116.7,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         }
+        ]
+       },
+       "dialog_settle": {
+        "ms": 0,
+        "clean": true,
+        "closed": 0,
+        "pending": [],
+        "open": false,
+        "history": false
+       },
+       "inp_ms": 152,
+       "input_method": "vitro-frame",
+       "fcp_ms": null,
+       "nodes": 1454,
+       "cards": 50,
+       "scroll": null,
+       "scroll_error": "no swipes",
+       "position": 2
+      },
+      "heavy": {
+       "tier": "heavy",
+       "css": null,
+       "dpr": null,
+       "protocol": 1,
+       "clarity": 1,
+       "load_ms": 351,
+       "first_screen_cards": 19,
+       "usable_ms": null,
+       "blocking_ms": 300100,
+       "long_frames": null,
+       "drawn_ms": 302,
+       "updates_all": null,
+       "updates": null,
+       "latency": null,
+       "arrivals": null,
+       "updates_run": {
+        "timed_out": true
+       },
+       "updates_error": null,
+       "state_ticks": 0,
+       "camera_run": {
+        "timed_out": true,
+        "first_frame_ms": null,
+        "shown_pct": null,
+        "max_gap_ms": null,
+        "stall_total_ms": null,
+        "streams": 0,
+        "detail": [],
+        "media": {
+         "codecs": [
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder"
+         ],
+         "flushes": 0,
+         "eos": 0
+        }
+       },
+       "dialog_run": {
+        "timed_out": true
+       },
+       "dialog_settle": null,
+       "inp_ms": 300100,
+       "input_method": null,
+       "fcp_ms": null,
+       "nodes": null,
+       "cards": null,
+       "scroll": {
+        "timed_out": true,
+        "p95_ms": null,
+        "jank_pct": null,
+        "frozen_pct": null,
+        "fps": null,
+        "n": 0
+       },
+       "scroll_error": null,
+       "timed_out_s": 300.1,
+       "timed_out_tasks": [
+        "tap",
+        "blocking",
+        "scroll",
+        "updates",
+        "dialog",
+        "camera"
+       ],
+       "scroll_source": "timed out",
+       "dialog_error": null,
+       "timed_out_after": "usable",
+       "position": 3
+      },
+      "light": {
+       "tier": "light",
+       "css": [
+        720,
+        1280
+       ],
+       "dpr": 1.5,
+       "protocol": 1,
+       "clarity": 1,
+       "load_ms": 253,
+       "first_screen_cards": 20,
+       "usable_ms": 253,
+       "blocking_ms": 0,
+       "long_frames": 0,
+       "drawn_ms": 187,
+       "busy_ms": [
+        49
+       ],
+       "updates_all": {
+        "n": 99,
+        "median_ms": 16.67,
+        "p95_ms": 16.67,
+        "p95_raw_ms": 16.67,
+        "max_ms": 16.67,
+        "fps": 60,
+        "jank_pct": 0,
+        "frozen_pct": 0
+       },
+       "updates": {
+        "n": 21,
+        "median_ms": 16.7,
+        "p95_ms": 16.67,
+        "p95_raw_ms": 16.7,
+        "max_ms": 16.7,
+        "fps": 59.97,
+        "jank_pct": 0.0,
+        "frozen_pct": 0.0
+       },
+       "latency": {
+        "n": 20,
+        "median_ms": 144.5,
+        "p95_ms": 277.8,
+        "max_ms": 311.1,
+        "skipped": 2,
+        "numbers": {
+         "n": 18,
+         "p95_ms": 311.1
+        },
+        "switches": {
+         "n": 2,
+         "p95_ms": 27.8
+        },
+        "unshown_floor_ms": 250.1
+       },
+       "arrivals": {
+        "sent": 22,
+        "arrived": 21,
+        "wait_p95_ms": 19.7,
+        "wait_max_ms": 19.8,
+        "clock_rtt_ms": 6
+       },
+       "updates_run": {
+        "latency_n": 20,
+        "latency_median_ms": 144.5,
+        "latency_p95_ms": 277.8,
+        "numbers_n": 18,
+        "numbers_p95_ms": 311.1,
+        "switches_n": 2,
+        "switches_p95_ms": 27.8,
+        "frames": {
+         "p95_ms": 16.67,
+         "jank_pct": 0.0,
+         "frozen_pct": 0.0,
+         "fps": 59.97,
+         "n": 21
+        },
+        "sent": 22,
+        "arrived": 21
+       },
+       "state_ticks": 20,
+       "camera_run": null,
+       "dialog_run": {
+        "n": 3,
+        "failed": 0,
+        "settled_ms": 429.47500800000125,
+        "frames": {
+         "p95_ms": 100.0,
+         "jank_pct": 100.0,
+         "frozen_pct": 0.0,
+         "fps": 16.72,
+         "n": 17
+        },
+        "open_ms": 37.5,
+        "close_ms": 390,
+        "longest_frame_ms": 100,
+        "dropped": 44,
+        "modes": [
+         "bottom-sheet"
+        ],
+        "reduced_motion": false,
+        "errors": [],
+        "dialogs": [
+         {
+          "entity": "light.clarity_2",
+          "kind": "light",
+          "open_ms": 37.5,
+          "shown_ms": 387.5,
+          "graph_ms": null,
+          "settled_ms": 387.48237399999925,
+          "close_ms": 340.1,
+          "dropped": 15,
+          "longest_frame_ms": 66.7,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         },
+         {
+          "entity": "climate.clarity_0",
+          "kind": "climate",
+          "open_ms": 36.9,
+          "shown_ms": 353.6,
+          "graph_ms": null,
+          "settled_ms": 353.58044599999994,
+          "close_ms": 339.7,
+          "dropped": 14,
+          "longest_frame_ms": 100,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         },
+         {
+          "entity": "sensor.clarity_10",
+          "kind": "sensor",
+          "open_ms": 29.5,
+          "shown_ms": 379.5,
+          "graph_ms": 429.5,
+          "settled_ms": 429.47500800000125,
+          "close_ms": 390,
+          "dropped": 15,
+          "longest_frame_ms": 66.7,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         }
+        ]
+       },
+       "dialog_settle": {
+        "ms": 0,
+        "clean": true,
+        "closed": 0,
+        "pending": [],
+        "open": false,
+        "history": false
+       },
+       "inp_ms": 64,
+       "input_method": "vitro-frame",
+       "fcp_ms": null,
+       "nodes": 482,
+       "cards": 20,
+       "scroll": null,
+       "scroll_error": "no swipes",
+       "position": 4
+      }
+     },
+     "order": [
+      "typical-nocam",
+      "typical",
+      "heavy",
+      "light"
+     ],
+     "warmup": null,
+     "between": [
+      "moving",
+      "moving",
+      "moving",
+      "moving",
+      "moving",
+      "moving"
+     ],
+     "error": null
+    },
+    {
+     "run": 3,
+     "ttid_ms": 1210,
+     "launch": "relaunched-by-system",
+     "own_page_state": "reference",
+     "own_page_loads": 0,
+     "engine_uri": "vitro",
+     "engine_ready_ms": 710,
+     "restart_to": "usable",
+     "camera_fallback": {
+      "typical": {
+       "path": "hls",
+       "transports": [
+        "hls"
+       ],
+       "fallbacks": [
+        null
+       ],
+       "first_frame_ms": 2484.1,
+       "shown_pct": 100,
+       "max_gap_ms": 152.5,
+       "stall_total_ms": 0,
+       "uncovered_ms": 0.0,
+       "streams": 1,
+       "expected": 1,
+       "window_ms": 30000,
+       "detail": [
+        {
+         "w": null,
+         "h": null,
+         "first_frame_ms": 2484.1,
+         "shown_pct": 100,
+         "max_gap_ms": 152.5,
+         "stall_total_ms": 0,
+         "stall_presented": null,
+         "frames": 450,
+         "decoded": null,
+         "dropped": null,
+         "waiting": null,
+         "source": "vitro-frames",
+         "webrtc": null,
+         "others": [],
+         "gaps_source": "vitro-frames (gaps over 500 ms)",
+         "callback_gaps": null,
+         "span_ms": 30000,
+         "stalls_at": [],
+         "transport": "hls",
+         "errors": [],
+         "freezes": null
+        }
+       ],
+       "fetches": null,
+       "view": "typical-hls",
+       "media": {
+        "codecs": [
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder"
+        ],
+        "flushes": 0,
+        "eos": 0
+       },
+       "error": null
+      },
+      "heavy": {
+       "first_frame_ms": null,
+       "shown_pct": null,
+       "max_gap_ms": null,
+       "stall_total_ms": null,
+       "streams": 0,
+       "path": "hls",
+       "view": "heavy-hls",
+       "media": {
+        "codecs": [
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder",
+         "c2.imx.avc.decoder"
+        ],
+        "flushes": 0,
+        "eos": 0
+       },
+       "error": null
+      }
+     },
+     "bad_page_lines": 0,
+     "lost_scroll_steps": 0,
+     "timed_out": [
+      "heavy",
+      "heavy-hls"
+     ],
+     "cpu_khz": [
+      [
+       "typical",
+       1798606873.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798606878.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798606883.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798606888.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798606893.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798606898.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798606903.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798606908.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical",
+       1798606913.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606929.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606934.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606939.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606944.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606949.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606954.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606959.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606964.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606970.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606975.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606980.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606985.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606990.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798606995.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607000.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607005.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607011.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607016.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607021.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607026.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607031.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607036.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607041.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607047.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607052.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607057.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607062.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607067.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607072.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607077.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607082.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607087.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607093.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607098.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607103.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607108.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607113.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607118.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607123.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607128.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607134.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607139.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607144.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607149.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607154.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607159.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607164.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607169.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607175.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607180.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607185.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607190.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607195.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607200.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607205.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607210.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607216.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607221.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy",
+       1798607226.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "light",
+       1798607246.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "light",
+       1798607251.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "light",
+       1798607256.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "light",
+       1798607261.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "light",
+       1798607267.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "light",
+       1798607272.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-nocam",
+       1798607287.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-nocam",
+       1798607292.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-nocam",
+       1798607297.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-nocam",
+       1798607302.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-nocam",
+       1798607307.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-nocam",
+       1798607312.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-hls",
+       1798607327.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-hls",
+       1798607333.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-hls",
+       1798607338.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-hls",
+       1798607343.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-hls",
+       1798607348.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-hls",
+       1798607353.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "typical-hls",
+       1798607358.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607373.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607378.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607384.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607389.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607394.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607399.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607404.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607409.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607414.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607419.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607425.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607430.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607435.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607440.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607445.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607450.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607455.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607460.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607465.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607471.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607476.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607481.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607486.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607491.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607496.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607501.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607507.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607512.1,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607517.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607522.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607527.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607532.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607537.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607542.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607548.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607553.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607558.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607563.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607568.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607573.7,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607578.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607583.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607589.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607594.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607599.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607604.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607609.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607614.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607619.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607625.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607630.2,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607635.3,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607640.4,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607645.5,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607650.6,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607655.8,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607660.9,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ],
+      [
+       "heavy-hls",
+       1798607666.0,
+       {
+        "0": 1800000,
+        "1": 1800000,
+        "2": 1800000,
+        "3": 1800000
+       }
+      ]
+     ],
+     "cpu_max_khz": {
+      "0": 1800000,
+      "1": 1800000,
+      "2": 1800000,
+      "3": 1800000
+     },
+     "cpu_clock_s": 5.0,
+     "start_ms": 2977,
+     "start_error": null,
+     "tiers": {
+      "typical": {
+       "tier": "typical",
+       "css": [
+        720,
+        1280
+       ],
+       "dpr": 1.5,
+       "protocol": 1,
+       "clarity": 1,
+       "load_ms": 265,
+       "first_screen_cards": 20,
+       "usable_ms": 1288,
+       "blocking_ms": 316.68,
+       "long_frames": 14,
+       "drawn_ms": 216,
+       "busy_ms": [
+        151,
+        49
+       ],
+       "updates_all": {
+        "n": 89,
+        "median_ms": 16.67,
+        "p95_ms": 33.33,
+        "p95_raw_ms": 33.33,
+        "max_ms": 66.67,
+        "fps": 53.94,
+        "jank_pct": 5.62,
+        "frozen_pct": 0
+       },
+       "updates": {
+        "n": 18,
+        "median_ms": 16.7,
+        "p95_ms": 66.67,
+        "p95_raw_ms": 66.7,
+        "max_ms": 66.7,
+        "fps": 39.98,
+        "jank_pct": 22.22,
+        "frozen_pct": 0.0
+       },
+       "latency": {
+        "n": 21,
+        "median_ms": 86.2,
+        "p95_ms": 152.9,
+        "max_ms": 169.6,
+        "skipped": 1,
+        "numbers": {
+         "n": 19,
+         "p95_ms": 169.6
+        },
+        "switches": {
+         "n": 2,
+         "p95_ms": 86.2
+        },
+        "unshown_floor_ms": 250.1
+       },
+       "arrivals": {
+        "sent": 22,
+        "arrived": 22,
+        "wait_p95_ms": 44.2,
+        "wait_max_ms": 68.4,
+        "clock_rtt_ms": 6.2
+       },
+       "updates_run": {
+        "latency_n": 21,
+        "latency_median_ms": 86.2,
+        "latency_p95_ms": 152.9,
+        "numbers_n": 19,
+        "numbers_p95_ms": 169.6,
+        "switches_n": 2,
+        "switches_p95_ms": 86.2,
+        "frames": {
+         "p95_ms": 66.67,
+         "jank_pct": 22.22,
+         "frozen_pct": 0.0,
+         "fps": 39.98,
+         "n": 18
+        },
+        "sent": 22,
+        "arrived": 22
+       },
+       "state_ticks": 20,
+       "camera_run": {
+        "path": "web_rtc",
+        "transports": [
+         "web_rtc"
+        ],
+        "fallbacks": [
+         null
+        ],
+        "first_frame_ms": 670,
+        "shown_pct": 84.2,
+        "max_gap_ms": 212.7,
+        "stall_total_ms": 0,
+        "uncovered_ms": 0.0,
+        "streams": 1,
+        "expected": 1,
+        "window_ms": 30000,
+        "detail": [
+         {
+          "w": null,
+          "h": null,
+          "first_frame_ms": 670,
+          "shown_pct": 84.2,
+          "max_gap_ms": 212.7,
+          "stall_total_ms": 0,
+          "stall_presented": null,
+          "frames": 379,
+          "decoded": null,
+          "dropped": null,
+          "waiting": null,
+          "source": "vitro-frames",
+          "webrtc": null,
+          "others": [],
+          "gaps_source": "vitro-frames (freeze rule)",
+          "callback_gaps": null,
+          "span_ms": 30000,
+          "stalls_at": [],
+          "transport": "web_rtc",
+          "errors": [],
+          "freezes": 0
+         }
+        ],
+        "fetches": null,
+        "media": {
+         "codecs": [
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder"
+         ],
+         "flushes": 0,
+         "eos": 0
+        }
+       },
+       "dialog_run": {
+        "n": 3,
+        "failed": 0,
+        "settled_ms": 503.3204820000028,
+        "frames": {
+         "p95_ms": 166.67,
+         "jank_pct": 100.0,
+         "frozen_pct": 0.0,
+         "fps": 10.16,
+         "n": 11
+        },
+        "open_ms": 67.4,
+        "close_ms": 437.7,
+        "longest_frame_ms": 166.7,
+        "dropped": 54,
+        "modes": [
+         "bottom-sheet"
+        ],
+        "reduced_motion": false,
+        "errors": [],
+        "dialogs": [
+         {
+          "entity": "light.clarity_2",
+          "kind": "light",
+          "open_ms": 57.8,
+          "shown_ms": 441.1,
+          "graph_ms": null,
+          "settled_ms": 441.14887000000454,
+          "close_ms": 321.8,
+          "dropped": 19,
+          "longest_frame_ms": 133.3,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         },
+         {
+          "entity": "climate.clarity_0",
+          "kind": "climate",
+          "open_ms": 67.4,
+          "shown_ms": 400.7,
+          "graph_ms": null,
+          "settled_ms": 400.719127999997,
+          "close_ms": 437.7,
+          "dropped": 17,
+          "longest_frame_ms": 166.7,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         },
+         {
+          "entity": "sensor.clarity_10",
+          "kind": "sensor",
+          "open_ms": 36.7,
+          "shown_ms": 403.3,
+          "graph_ms": 503.3,
+          "settled_ms": 503.3204820000028,
+          "close_ms": 425.5,
+          "dropped": 18,
+          "longest_frame_ms": 116.7,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         }
+        ]
+       },
+       "dialog_settle": {
+        "ms": 0,
+        "clean": true,
+        "closed": 0,
+        "pending": [],
+        "open": false,
+        "history": false
+       },
+       "inp_ms": 136,
+       "input_method": "vitro-frame",
+       "fcp_ms": null,
+       "nodes": 862,
+       "cards": 50,
+       "scroll": null,
+       "scroll_error": "no swipes",
+       "position": 1
+      },
+      "heavy": {
+       "tier": "heavy",
+       "css": null,
+       "dpr": null,
+       "protocol": 1,
+       "clarity": 1,
+       "load_ms": 299,
+       "first_screen_cards": 19,
+       "usable_ms": null,
+       "blocking_ms": 300100,
+       "long_frames": null,
+       "drawn_ms": 250,
+       "updates_all": null,
+       "updates": null,
+       "latency": null,
+       "arrivals": null,
+       "updates_run": {
+        "timed_out": true
+       },
+       "updates_error": null,
+       "state_ticks": 0,
+       "camera_run": {
+        "timed_out": true,
+        "first_frame_ms": null,
+        "shown_pct": null,
+        "max_gap_ms": null,
+        "stall_total_ms": null,
+        "streams": 0,
+        "detail": [],
+        "media": {
+         "codecs": [
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder",
+          "c2.imx.avc.decoder"
+         ],
+         "flushes": 0,
+         "eos": 0
+        }
+       },
+       "dialog_run": {
+        "timed_out": true
+       },
+       "dialog_settle": null,
+       "inp_ms": 300100,
+       "input_method": null,
+       "fcp_ms": null,
+       "nodes": null,
+       "cards": null,
+       "scroll": {
+        "timed_out": true,
+        "p95_ms": null,
+        "jank_pct": null,
+        "frozen_pct": null,
+        "fps": null,
+        "n": 0
+       },
+       "scroll_error": null,
+       "timed_out_s": 300.1,
+       "timed_out_tasks": [
+        "tap",
+        "blocking",
+        "scroll",
+        "updates",
+        "dialog",
+        "camera"
+       ],
+       "scroll_source": "timed out",
+       "dialog_error": null,
+       "timed_out_after": "usable",
+       "position": 2
+      },
+      "light": {
+       "tier": "light",
+       "css": [
+        720,
+        1280
+       ],
+       "dpr": 1.5,
+       "protocol": 1,
+       "clarity": 1,
+       "load_ms": 259,
+       "first_screen_cards": 20,
+       "usable_ms": 293,
+       "blocking_ms": 0,
+       "long_frames": 0,
+       "drawn_ms": 193,
+       "busy_ms": [
+        55
+       ],
+       "updates_all": {
+        "n": 99,
+        "median_ms": 16.67,
+        "p95_ms": 16.67,
+        "p95_raw_ms": 16.67,
+        "max_ms": 16.67,
+        "fps": 60,
+        "jank_pct": 0,
+        "frozen_pct": 0
+       },
+       "updates": {
+        "n": 28,
+        "median_ms": 16.7,
+        "p95_ms": 16.67,
+        "p95_raw_ms": 16.7,
+        "max_ms": 16.7,
+        "fps": 59.97,
+        "jank_pct": 0.0,
+        "frozen_pct": 0.0
+       },
+       "latency": {
+        "n": 21,
+        "median_ms": 152.4,
+        "p95_ms": 235.8,
+        "max_ms": 302.4,
+        "skipped": 1,
+        "numbers": {
+         "n": 19,
+         "p95_ms": 302.4
+        },
+        "switches": {
+         "n": 2,
+         "p95_ms": 35.8
+        },
+        "unshown_floor_ms": 250.1
+       },
+       "arrivals": {
+        "sent": 22,
+        "arrived": 22,
+        "wait_p95_ms": 28.4,
+        "wait_max_ms": 42.5,
+        "clock_rtt_ms": 5.6
+       },
+       "updates_run": {
+        "latency_n": 21,
+        "latency_median_ms": 152.4,
+        "latency_p95_ms": 235.8,
+        "numbers_n": 19,
+        "numbers_p95_ms": 302.4,
+        "switches_n": 2,
+        "switches_p95_ms": 35.8,
+        "frames": {
+         "p95_ms": 16.67,
+         "jank_pct": 0.0,
+         "frozen_pct": 0.0,
+         "fps": 59.97,
+         "n": 28
+        },
+        "sent": 22,
+        "arrived": 22
+       },
+       "state_ticks": 20,
+       "camera_run": null,
+       "dialog_run": {
+        "n": 3,
+        "failed": 0,
+        "settled_ms": 438.97798899999907,
+        "frames": {
+         "p95_ms": 100.0,
+         "jank_pct": 100.0,
+         "frozen_pct": 0.0,
+         "fps": 16.72,
+         "n": 17
+        },
+        "open_ms": 39,
+        "close_ms": 364.7,
+        "longest_frame_ms": 100,
+        "dropped": 44,
+        "modes": [
+         "bottom-sheet"
+        ],
+        "reduced_motion": false,
+        "errors": [],
+        "dialogs": [
+         {
+          "entity": "light.clarity_2",
+          "kind": "light",
+          "open_ms": 30.8,
+          "shown_ms": 380.8,
+          "graph_ms": null,
+          "settled_ms": 380.79145900000003,
+          "close_ms": 364.7,
+          "dropped": 15,
+          "longest_frame_ms": 66.7,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         },
+         {
+          "entity": "climate.clarity_0",
+          "kind": "climate",
+          "open_ms": 38.6,
+          "shown_ms": 372,
+          "graph_ms": null,
+          "settled_ms": 371.9683999999979,
+          "close_ms": 323.4,
+          "dropped": 15,
+          "longest_frame_ms": 100,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         },
+         {
+          "entity": "sensor.clarity_10",
+          "kind": "sensor",
+          "open_ms": 39,
+          "shown_ms": 372.3,
+          "graph_ms": 439,
+          "settled_ms": 438.97798899999907,
+          "close_ms": 357.8,
+          "dropped": 14,
+          "longest_frame_ms": 66.7,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         }
+        ]
+       },
+       "dialog_settle": {
+        "ms": 0,
+        "clean": true,
+        "closed": 0,
+        "pending": [],
+        "open": false,
+        "history": false
+       },
+       "inp_ms": 64,
+       "input_method": "vitro-frame",
+       "fcp_ms": null,
+       "nodes": 482,
+       "cards": 20,
+       "scroll": null,
+       "scroll_error": "no swipes",
+       "position": 3
+      },
+      "typical-nocam": {
+       "tier": "typical-nocam",
+       "css": [
+        720,
+        1280
+       ],
+       "dpr": 1.5,
+       "protocol": 1,
+       "clarity": 1,
+       "load_ms": 237,
+       "first_screen_cards": 20,
+       "usable_ms": 785,
+       "blocking_ms": 133.32,
+       "long_frames": 5,
+       "drawn_ms": 172,
+       "busy_ms": [
+        131,
+        4
+       ],
+       "updates_all": {
+        "n": 99,
+        "median_ms": 16.67,
+        "p95_ms": 16.67,
+        "p95_raw_ms": 16.67,
+        "max_ms": 16.67,
+        "fps": 60,
+        "jank_pct": 0,
+        "frozen_pct": 0
+       },
+       "updates": {
+        "n": 26,
+        "median_ms": 16.7,
+        "p95_ms": 16.67,
+        "p95_raw_ms": 16.7,
+        "max_ms": 16.7,
+        "fps": 60.03,
+        "jank_pct": 0.0,
+        "frozen_pct": 0.0
+       },
+       "latency": {
+        "n": 20,
+        "median_ms": 121.0,
+        "p95_ms": 271.0,
+        "max_ms": 321.0,
+        "skipped": 2,
+        "numbers": {
+         "n": 18,
+         "p95_ms": 321.0
+        },
+        "switches": {
+         "n": 2,
+         "p95_ms": 71.0
+        },
+        "unshown_floor_ms": 250.1
+       },
+       "arrivals": {
+        "sent": 22,
+        "arrived": 22,
+        "wait_p95_ms": 21.4,
+        "wait_max_ms": 39.3,
+        "clock_rtt_ms": 5.9
+       },
+       "updates_run": {
+        "latency_n": 20,
+        "latency_median_ms": 121.0,
+        "latency_p95_ms": 271.0,
+        "numbers_n": 18,
+        "numbers_p95_ms": 321.0,
+        "switches_n": 2,
+        "switches_p95_ms": 71.0,
+        "frames": {
+         "p95_ms": 16.67,
+         "jank_pct": 0.0,
+         "frozen_pct": 0.0,
+         "fps": 60.03,
+         "n": 26
+        },
+        "sent": 22,
+        "arrived": 22
+       },
+       "state_ticks": 20,
+       "camera_run": null,
+       "dialog_run": {
+        "n": 3,
+        "failed": 0,
+        "settled_ms": 421.1446309999883,
+        "frames": {
+         "p95_ms": 100.0,
+         "jank_pct": 100.0,
+         "frozen_pct": 0.0,
+         "fps": 15.0,
+         "n": 14
+        },
+        "open_ms": 37.8,
+        "close_ms": 339.9,
+        "longest_frame_ms": 100,
+        "dropped": 42,
+        "modes": [
+         "bottom-sheet"
+        ],
+        "reduced_motion": false,
+        "errors": [],
+        "dialogs": [
+         {
+          "entity": "light.clarity_2",
+          "kind": "light",
+          "open_ms": 37.3,
+          "shown_ms": 353.9,
+          "graph_ms": null,
+          "settled_ms": 353.92789300000004,
+          "close_ms": 306.5,
+          "dropped": 14,
+          "longest_frame_ms": 66.7,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         },
+         {
+          "entity": "climate.clarity_0",
+          "kind": "climate",
+          "open_ms": 36.6,
+          "shown_ms": 336.6,
+          "graph_ms": null,
+          "settled_ms": 336.5663490000006,
+          "close_ms": 339.9,
+          "dropped": 14,
+          "longest_frame_ms": 100,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         },
+         {
+          "entity": "sensor.clarity_10",
+          "kind": "sensor",
+          "open_ms": 37.8,
+          "shown_ms": 354.5,
+          "graph_ms": 421.1,
+          "settled_ms": 421.1446309999883,
+          "close_ms": 306.4,
+          "dropped": 14,
+          "longest_frame_ms": 66.7,
+          "show_duration_ms": 300,
+          "error": null,
+          "close_error": null
+         }
+        ]
+       },
+       "dialog_settle": {
+        "ms": 0,
+        "clean": true,
+        "closed": 0,
+        "pending": [],
+        "open": false,
+        "history": false
+       },
+       "inp_ms": 56,
+       "input_method": "vitro-frame",
+       "fcp_ms": null,
+       "nodes": 1074,
+       "cards": 50,
+       "scroll": null,
+       "scroll_error": "no swipes",
+       "position": 4
+      }
+     },
+     "order": [
+      "typical",
+      "heavy",
+      "light",
+      "typical-nocam"
+     ],
+     "warmup": null,
+     "between": [
+      "moving",
+      "moving",
+      "moving",
+      "moving",
+      "moving",
+      "moving"
+     ],
+     "error": null
+    }
+   ]
+  }
+ },
+ "detail": {
+  "synthetic": null,
+  "open_split": {
+   "light": {
+    "runs": 3,
+    "window_ms": 803.3,
+    "frames": 2,
+    "slow_frames": 2,
+    "phases_ms": {
+     "unknown_delay": 55.7,
+     "input_handling": 0.1,
+     "animation": 2,
+     "layout_measure": 0.7,
+     "draw": 0.8,
+     "sync": 2,
+     "command_issue": 99.4,
+     "swap_buffers": 18.6
+    },
+    "vitro": {
+     "first_pass_ms": 62.3,
+     "chunks": 0,
+     "chunk_make_ms": 0,
+     "chunk_place_ms": 0,
+     "measure_ms": 25.8,
+     "measure_passes": 1,
+     "layout_ms": 6.8,
+     "layout_passes": 1,
+     "cards_ms": {
+      "tile": 27,
+      "entities": 12.8,
+      "glance": 6.1,
+      "clock": 5.8,
+      "sensor": 4.2
+     }
+    }
+   },
+   "typical-nocam": {
+    "runs": 3,
+    "window_ms": 1404,
+    "frames": 13,
+    "slow_frames": 12,
+    "phases_ms": {
+     "unknown_delay": 613.9,
+     "input_handling": 0.4,
+     "animation": 2.8,
+     "layout_measure": 109.1,
+     "draw": 37.7,
+     "sync": 17.7,
+     "command_issue": 544.6,
+     "swap_buffers": 117.9
+    },
+    "vitro": {
+     "first_pass_ms": 67.9,
+     "chunks": 9,
+     "chunk_make_ms": 104.3,
+     "chunk_place_ms": 10.8,
+     "measure_ms": 83.2,
+     "measure_passes": 9,
+     "layout_ms": 37.2,
+     "layout_passes": 9,
+     "cards_ms": {
+      "tile": 62.4,
+      "entities": 50.8,
+      "sensor": 16,
+      "glance": 12.6,
+      "clock": 5.2,
+      "history-graph": 4.7,
+      "picture": 3.2
+     }
+    }
+   },
+   "typical": {
+    "runs": 3,
+    "window_ms": 3910.9,
+    "frames": 56,
+    "slow_frames": 38,
+    "phases_ms": {
+     "unknown_delay": 1628.7,
+     "input_handling": 1.7,
+     "animation": 9.5,
+     "layout_measure": 156.3,
+     "draw": 132.2,
+     "sync": 63.8,
+     "command_issue": 3080.3,
+     "swap_buffers": 85.6
+    },
+    "vitro": {
+     "first_pass_ms": 65.5,
+     "chunks": 10,
+     "chunk_make_ms": 111,
+     "chunk_place_ms": 11.8,
+     "measure_ms": 81.3,
+     "measure_passes": 12,
+     "layout_ms": 47.1,
+     "layout_passes": 12,
+     "cards_ms": {
+      "tile": 64,
+      "entities": 54.3,
+      "glance": 18.6,
+      "sensor": 17.8,
+      "clock": 4.9,
+      "history-graph": 4.7,
+      "picture-entity": 1.5,
+      "picture": 1.3
+     }
+    }
+   },
+   "heavy": {
+    "runs": 3,
+    "window_ms": 30120.1,
+    "frames": 499,
+    "slow_frames": 499,
+    "phases_ms": {
+     "unknown_delay": 19286.2,
+     "input_handling": 16.7,
+     "animation": 76.2,
+     "layout_measure": 706.3,
+     "draw": 446.4,
+     "sync": 470.3,
+     "command_issue": 28298.5,
+     "swap_buffers": 517.8
+    }
+   }
+  }
+ },
+ "real_use": null,
+ "thermal": [
+  {
+   "phase": "start",
+   "zones": {}
+  },
+  {
+   "phase": "refstart-1",
+   "zones": {}
+  },
+  {
+   "phase": "refstart-2",
+   "zones": {}
+  },
+  {
+   "phase": "refstart-3",
+   "zones": {}
+  },
+  {
+   "phase": "end",
+   "zones": {}
+  }
+ ],
+ "notes": {
+  "good": "Typical dashboards feel good without a camera: taps, opening a view and more-info dialogs are quick, and live updates are fluid; with one, it blocks for 0.6 s after it is drawn.",
+  "limits": "Bigger dashboards slow down: heavy takes 300 s to answer a tap, blocks for 300 s after it is drawn and doesn't open a more-info dialog fully.",
+  "causes": [
+   "Memory isn't the limit (238 of 972 MB)."
+  ],
+  "text": "Typical dashboards feel good without a camera: taps, opening a view and more-info dialogs are quick, and live updates are fluid; with one, it blocks for 0.6 s after it is drawn. Bigger dashboards slow down: heavy takes 300 s to answer a tap, blocks for 300 s after it is drawn and doesn't open a more-info dialog fully. Memory isn't the limit (238 of 972 MB).",
+  "rubric": 3
+ }
+}
